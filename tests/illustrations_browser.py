@@ -22,6 +22,23 @@ LESSONS = [
     {'id': 'pk2-2606-t5-l5', 'name': 'PK2_5 - Toy Factory_5', 'count': 9},
     {'id': 'pk2-2606-t5-l6', 'name': 'PK2_5 - Toy Factory_6', 'count': 19},
 ]
+# Independent expectations transcribed from the November 21 and 22 sheets.
+NOVEMBER_LESSONS = [
+    {'id': 'pk2-2606-t5-l7', 'name': 'PK2_5 - Toy Factory_7', 'count': 7,
+     'printed_class': 'RISE DBP_PK2_2606', 'number': 7,
+     'core': [('legs', 'Legs'), ('knees', 'Knees'), ('toes', 'Toes'), ('run', 'Run')],
+     'key': [('raise', 'Raise'), ('bend', 'Bend'), ('touch', 'Touch')],
+     'references': ['How many (legs)', '(2 legs)', '(L-E-G-S)']},
+    {'id': 'pk2-2606-t5-l8', 'name': 'PK2_5 - Toy Factory_8', 'count': 16,
+     'printed_class': 'RISE DBP_PK2_2606', 'number': 8,
+     'core': [('foot', 'Foot'), ('feet', 'Feet'), ('legs', 'Legs'),
+              ('knees', 'Knees'), ('toes', 'Toes')],
+     'key': [('walk', 'Walk'), ('jump', 'Jump'), ('run', 'Run'), ('raise', 'Raise'),
+             ('bend', 'Bend'), ('touch', 'Touch'), ('robot', 'Robot'),
+             ('clumsy', 'Clumsy'), ('fall-down', 'Fall down'), ('find', 'Find'), ('frog', 'Frog')],
+     'references': ['What are these/they?', 'How many (shoulders)',
+                    '(2 shoulders)', '(K-N-E-E-S)']},
+]
 INSTALL_STATES = """(() => {
   window.__illustrationInstallStates = [];
   const register = navigator.serviceWorker.register.bind(navigator.serviceWorker);
@@ -199,13 +216,31 @@ def run(report):
                 card = page.locator('.lesson').filter(has=page.get_by_text(lesson['name'], exact=True))
                 expect(card.locator('.tag.green')).to_have_text(str(lesson['count']) + ' learning targets')
                 card.locator('summary').click()
-                expect(card).to_contain_text('Original class: PK2_2606')
+                expect(card).to_contain_text('Original class: ' + lesson.get('printed_class', 'PK2_2606'))
                 expect(card.locator('.vocab-list span')).to_have_count(lesson['count'])
+                expected_targets = [(item, word, role) for role in ('core', 'key')
+                                    for item, word in lesson.get(role, [])]
+                if expected_targets:
+                    expect(card.locator('.vocab-list span')).to_have_text(
+                        [word + ' (' + role + ')' for _, word, role in expected_targets])
+                    for reference in lesson['references']:
+                        expect(card).to_contain_text(reference)
+                    no_overflow(page, 'source card: ' + lesson['id'])
+                    card.screenshot(path=str(report.parent / (
+                        'november22-lesson' + str(lesson['number']) + '-source-phone.png')))
                 card.get_by_role('button', name="Let's learn", exact=True).click()
                 expect(page.locator('.answer')).to_have_count(4)
                 current = session(state(page), lesson)
                 assert len(current['questions']) == lesson['count']
                 assert all(len(q['question']['options']) == 4 for q in current['questions'])
+                if expected_targets:
+                    assert [(q['question']['itemId'], q['question']['word'], q['question']['roles'])
+                            for q in current['questions']] == [
+                                (item, word, [role]) for item, word, role in expected_targets]
+                    assert all(q['question']['lessonIds'] == [lesson['id']]
+                               and q['question']['topicId'] == 'toy-factory'
+                               and q['attempts'] == [] and q['firstCorrect'] is None
+                               for q in current['questions'])
                 return current
 
             def resume(page, lesson):
@@ -259,6 +294,31 @@ def run(report):
                         ok(f'all {len(pictures)} SVG previews decode, expose credits and create no learning history')
 
                         nav(page, 'My lessons')
+                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-16 to 2026-11-22')
+                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-16')
+                        expect(page.locator('#toast')).to_be_hidden(timeout=10000)
+                        for lesson in NOVEMBER_LESSONS:
+                            previous = {s['id']: s['questions'] for s in state(page)['sessions']}
+                            current = play(page, lesson)
+                            for width, height in [(390, 844), (768, 1024)]:
+                                page.set_viewport_size({'width': width, 'height': height})
+                                no_overflow(page, (lesson['id'], width))
+                                expect(page.locator('.answer')).to_have_count(4)
+                                if width == 390:
+                                    page.locator('.quiz-shell').screenshot(path=str(report.parent / (
+                                        'november22-lesson' + str(lesson['number']) + '-quiz-phone.png')))
+                            page.set_viewport_size({'width': 390, 'height': 844})
+                            pause(page)
+                            resume(page, lesson)
+                            resumed = saved(page, lambda s: not session(s, lesson)['paused'],
+                                            'resumed ' + lesson['id'])
+                            assert session(resumed, lesson)['id'] == current['id']
+                            assert session(resumed, lesson)['questions'] == current['questions']
+                            pause(page)
+                            assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
+                                       if s['id'] in previous)
+                        ok('November 21/22 lessons keep 7/16 targets, source roles/class, speaking exceptions and independent resume')
+
                         play(page, LESSONS[0])
                         current = session(state(page), LESSONS[0])
                         jump_index = next(i for i, q in enumerate(current['questions'])

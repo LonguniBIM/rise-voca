@@ -2,7 +2,13 @@
 
 The parent requested external libraries for words that native emoji do not represent clearly, using `LonguniBIM/voca-flyers` as a reference. The reference was inspected at `c55b9332c82fa64a77455713b5d842758b323fcf`, including its explicit mapping, download/validation script, manifest, attribution and local review workflow. That repository remains read-only.
 
-## Release scope
+## November 22 additions
+
+`data/lesson-packs/2026-11-22-toy-factory.json` adds three unchanged Mulberry SVG candidates: **Raise** (`raise_feet_,_to.svg`), **Bend** (`crouch_,_to.svg`, an example with bent knees) and **Fall down** (`fall_over_,_to.svg`). They use the same pinned source and bundled license, preserve the original bytes and start as `needs-review`. **Legs** uses two native leg emoji. No earlier picture recipe or approval identity is changed.
+
+There are now **31 external picture mappings using 31 distinct SVG files**. Four new words remain without an exact selected image: **Knees** (the inspected symbol identifies one knee), **Toes** (a foot does not isolate toes), **Clumsy** (a fall alone does not establish the adjective) and **Find** (searching is not successful finding; the inspected Find symbol shows no found object). Together with the nine earlier gaps below, **13 words** use authored clues without a picture. See `TOY_FACTORY_NOVEMBER_21_22.md` for the complete source coverage.
+
+## November 15 release scope
 
 `data/lesson-packs/2026-11-15b-illustrations.json` adds **28 external picture mappings using 28 distinct SVG files**. It also adds a native Blueberry candidate; that question identifies the fruit and does not assess singular/plural quantity. Existing non-missing emoji/CSS records are not replaced or re-approved.
 
@@ -22,7 +28,7 @@ Every SVG was rendered and visually inspected before selection. Upstream bytes r
 - On, Beside and Under show the correct spatial relation without reproducing every object in the verbal example. Touch shows contact with a surface while its clue describes touching the nose. Parent review makes the picture examples explicit.
 - Act out uses a performer on a stage. It does not assess the child's acting or speech.
 
-Nine words still lack a sufficiently exact selected picture:
+Nine words from the November 15 catalog still lack a sufficiently exact selected picture:
 
 | Word | Why the examined alternatives were not attached |
 | --- | --- |

@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-toy-factory-week-2026-11-16",
+  "contentVersion": "2026.11.22.1",
+  "words": [
+    [
+      "legs",
+      "Legs",
+      "chân",
+      "Which body parts are between your hips and your feet?",
+      [
+        "Arms",
+        "Fingers",
+        "Ears"
+      ],
+      "They help you stand, walk and run.",
+      "🦵🦵",
+      "toy-factory"
+    ],
+    [
+      "knees",
+      "Knees",
+      "đầu gối",
+      "Your legs bend in the middle when you sit down. What are these body parts called?",
+      [
+        "Toes",
+        "Shoulders",
+        "Fingers"
+      ],
+      "Point to the middle of each leg, where it bends.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "toes",
+      "Toes",
+      "các ngón chân",
+      "What are the small parts at the front of your feet called?",
+      [
+        "Fingers",
+        "Ears",
+        "Teeth"
+      ],
+      "You can wiggle them inside your socks.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "raise",
+      "Raise",
+      "nâng lên",
+      "You move your leg up off the floor. What do you do to your leg?",
+      [
+        "Lower",
+        "Touch",
+        "Wash"
+      ],
+      "Move it higher, away from the floor.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "bend",
+      "Bend",
+      "gập, uốn cong",
+      "Your leg is straight. You fold it at the knee. What do you do?",
+      [
+        "Clap",
+        "Wave",
+        "Stretch"
+      ],
+      "Your leg does not stay straight at the knee.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "clumsy",
+      "Clumsy",
+      "vụng về",
+      "A robot often trips and knocks things over by accident. What is it like?",
+      [
+        "Careful",
+        "Quiet",
+        "Sleepy"
+      ],
+      "It has trouble moving carefully.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "fall-down",
+      "Fall down",
+      "ngã xuống",
+      "The robot trips and ends up on the floor. What does it do?",
+      [
+        "Stand up",
+        "Jump up",
+        "Sit down"
+      ],
+      "It loses its balance and lands on the ground.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "find",
+      "Find",
+      "tìm thấy",
+      "You look for a missing toy and see it under a chair. What do you do?",
+      [
+        "Lose",
+        "Hide",
+        "Throw"
+      ],
+      "Now you know where the toy is.",
+      "",
+      "toy-factory"
+    ]
+  ],
+  "illustrations": [
+    {
+      "id": "raise",
+      "itemId": "raise",
+      "kind": "svg",
+      "visual": "",
+      "provider": "Mulberry Symbols",
+      "creator": "Steve Lee / Mulberry Symbols",
+      "sourceUrl": "https://github.com/mulberrysymbols/mulberry-symbols/blob/9cbab9f400c5de44e2bc58839cca07294aadb086/EN/raise_feet_,_to.svg",
+      "sourceVersion": "9cbab9f400c5de44e2bc58839cca07294aadb086",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licensePath": "assets/licenses/mulberry-license.txt",
+      "assetPath": "assets/illustrations/mulberry/raise-993eb3cebf6d.svg",
+      "sha256": "993eb3cebf6ddfd80e3cb03b394a1055de4e57134a6fb19bd30f8698e6ea383c",
+      "attribution": "Mulberry Symbols by Steve Lee / Mulberry Symbols. CC-BY-SA-4.0. Original SVG, unchanged.",
+      "styleVersion": "local-svg-v1",
+      "status": "needs-review",
+      "reason": "",
+      "selectionNote": "A person lifts both legs upward while lying back; the movement arrow supports the body-part action."
+    },
+    {
+      "id": "bend",
+      "itemId": "bend",
+      "kind": "svg",
+      "visual": "",
+      "provider": "Mulberry Symbols",
+      "creator": "Steve Lee / Mulberry Symbols",
+      "sourceUrl": "https://github.com/mulberrysymbols/mulberry-symbols/blob/9cbab9f400c5de44e2bc58839cca07294aadb086/EN/crouch_,_to.svg",
+      "sourceVersion": "9cbab9f400c5de44e2bc58839cca07294aadb086",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licensePath": "assets/licenses/mulberry-license.txt",
+      "assetPath": "assets/illustrations/mulberry/bend-8f41434854a5.svg",
+      "sha256": "8f41434854a5539cccaeaaa00f26af708b05f74ae57cbd5d77ac60a44111c4eb",
+      "attribution": "Mulberry Symbols by Steve Lee / Mulberry Symbols. CC-BY-SA-4.0. Original SVG, unchanged.",
+      "styleVersion": "local-svg-v1",
+      "status": "needs-review",
+      "reason": "",
+      "selectionNote": "A crouching person shows both knees bent. This is an example of bending the knees, rather than a straight-legged waist bend."
+    },
+    {
+      "id": "fall-down",
+      "itemId": "fall-down",
+      "kind": "svg",
+      "visual": "",
+      "provider": "Mulberry Symbols",
+      "creator": "Steve Lee / Mulberry Symbols",
+      "sourceUrl": "https://github.com/mulberrysymbols/mulberry-symbols/blob/9cbab9f400c5de44e2bc58839cca07294aadb086/EN/fall_over_,_to.svg",
+      "sourceVersion": "9cbab9f400c5de44e2bc58839cca07294aadb086",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licensePath": "assets/licenses/mulberry-license.txt",
+      "assetPath": "assets/illustrations/mulberry/fall-down-48673c21c56e.svg",
+      "sha256": "48673c21c56e8ef984d140b3e185f471bd3f6c0b49a71aea2847e7c9c716a570",
+      "attribution": "Mulberry Symbols by Steve Lee / Mulberry Symbols. CC-BY-SA-4.0. Original SVG, unchanged.",
+      "styleVersion": "local-svg-v1",
+      "status": "needs-review",
+      "reason": "",
+      "selectionNote": "A person tips forward with their arms out and one foot off the ground, depicting a fall."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pk2-2606-t5-l7",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 7,
+      "name": "PK2_5 - Toy Factory_7",
+      "date": "2026-11-21",
+      "title": "Legs, Knees and Toes",
+      "song": "Hokey Pokey",
+      "core": [
+        "legs",
+        "knees",
+        "toes",
+        "run"
+      ],
+      "key": [
+        "raise",
+        "bend",
+        "touch"
+      ],
+      "sourceQuestions": [
+        "What are these?",
+        "How many (legs) ... do you have?",
+        "Can you spell (legs)...?",
+        "Can you raise your legs/bend your knees/touch your toes?"
+      ],
+      "sourceAnswers": [
+        "These/They are my ...",
+        "I have ... (2 legs)",
+        "(L-E-G-S)",
+        "Yes, I can."
+      ],
+      "sourceNotes": "The sheet prints class RISE DBP_PK2_2606. Practise all four Core Words and three Key Words. Legs, Knees and Toes keep their plural forms. Speaking, actions and spelling are parent-led and unscored.",
+      "reading": "Parent-led home reading: Toy Factory. Summary: the robot finds its toes and two legs, then its knees, the last parts of its lower body. The original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRDh5dcbewMStpMmigXZzqll4erz1qOCnfdo.jpg",
+        "sha256": "656a291cb9f5447127686df69842fe36d8042a61890375057845c4649c02fdb0",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedTitle": "Legs, Knees and Toes",
+        "printedCoreWords": "legs; knees; toes; run",
+        "printedKeyWords": "raise; bend; touch",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image. Preserve the complete printed class separately from the existing PK2_2606 catalog key, plural body-part forms, numeric 2 and source speaking wording. Normalize display capitalization, line wrapping, whitespace, ellipsis length and terminal punctuation only. Incomplete speaking prompts remain unfilled. The spelling reference remains unscored. Home reading is summarized in English. All vocabulary is legible; original scans are not published."
+      }
+    },
+    {
+      "id": "pk2-2606-t5-l8",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 8,
+      "name": "PK2_5 - Toy Factory_8",
+      "date": "2026-11-22",
+      "title": "Foot/Feet, Walk, Jump, Run, Legs, Knees and Toes",
+      "song": "Hokey Pokey",
+      "core": [
+        "foot",
+        "feet",
+        "legs",
+        "knees",
+        "toes"
+      ],
+      "key": [
+        "walk",
+        "jump",
+        "run",
+        "raise",
+        "bend",
+        "touch",
+        "robot",
+        "clumsy",
+        "fall-down",
+        "find",
+        "frog"
+      ],
+      "sourceQuestions": [
+        "What is this?",
+        "What are these/they?",
+        "Can you run?",
+        "How many (shoulders) ... do you have?",
+        "Show me your (legs) ...",
+        "Can you spell (knees) ...?"
+      ],
+      "sourceAnswers": [
+        "This is my ...",
+        "These/They are my ...",
+        "Yes, I can.",
+        "I have ... (2 shoulders)",
+        "These are my ... (legs)",
+        "(K-N-E-E-S)"
+      ],
+      "sourceNotes": "The sheet prints class RISE DBP_PK2_2606. Practise all five Core Words and eleven Key Words; Walk through Touch are in the left Key Words column. The speaking example says shoulders and 2 shoulders on the original sheet, although Shoulders is not one of this lesson's vocabulary targets. That wording is retained for parent-led, unscored practice, together with What are these/they? and the spelling of Knees.",
+      "sourceWarnings": [
+        {
+          "code": "TOY-L8-SHOULDERS-SPEAKING",
+          "scope": "unscored-speaking-reference",
+          "blocksVocabulary": false,
+          "message": "The printed speaking example uses shoulders / 2 shoulders, but Shoulders is absent from both vocabulary lists. Preserve that source example without adding a quiz target or changing it to another body part."
+        }
+      ],
+      "reading": "Parent-led home reading: Toy Factory. Summary: all the robot's body parts have been found and put back in the right places, so the robot can move again. The original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRDh5djwYaRM1eoVZiSjtkNI7xnji393ZYJc.jpg",
+        "sha256": "bd79cff83b45f407aeb640976a7a5fcea8245002737accea4965ef4494129474",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedTitle": "Foot/Feet, Walk, Jump, Run, Legs, Knees and Toes",
+        "printedCoreWords": "foot; feet; legs; knees; toes",
+        "printedKeyWords": "walk; jump; run; raise; bend; touch | robot; clumsy; fall down; find; frog",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image. The Key Words area has two columns: Walk through Touch on the left and Robot through Frog on the right; both are Key Words. Preserve the complete printed class separately from the existing PK2_2606 catalog key, plural body-part forms, the phrase Fall down, What are these/they?, numeric 2 shoulders and K-N-E-E-S. Normalize display capitalization, line wrapping, whitespace, ellipsis length and terminal punctuation only. The shoulders speaking example remains unscored and does not change the vocabulary lists. Home reading is summarized in English. All vocabulary is legible; original scans are not published."
+      }
+    }
+  ]
+}
