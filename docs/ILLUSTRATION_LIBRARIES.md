@@ -2,11 +2,17 @@
 
 The parent requested external libraries for words that native emoji do not represent clearly, using `LonguniBIM/voca-flyers` as a reference. The reference was inspected at `c55b9332c82fa64a77455713b5d842758b323fcf`, including its explicit mapping, download/validation script, manifest, attribution and local review workflow. That repository remains read-only.
 
+## November 29 additions
+
+`data/lesson-packs/2026-11-29-toy-factory.json` adds one unchanged Mulberry SVG for **Stamp** (`stamp_,_to.svg`): the foot moves downward, matching the body-action meaning. **Shrug** uses the native `🤷` cue. Both start as `needs-review`; the SVG uses the existing source pin and license notice. Earlier image records and approval identities remain unchanged.
+
+There are now **32 external mappings using 32 distinct SVG files**. **Fall apart, Put together, Fold and Twist** remain without exact selected images: the inspected symbols depicted deliberate breaking, joining groups/objects, folded clothing or a change in walking direction, rather than the robot/body actions used in these questions. Together with the previous thirteen gaps, **17 words** remain answerable through clues without a picture. See `TOY_FACTORY_NOVEMBER_28_29.md` for source coverage and contextual sense choices.
+
 ## November 22 additions
 
 `data/lesson-packs/2026-11-22-toy-factory.json` adds three unchanged Mulberry SVG candidates: **Raise** (`raise_feet_,_to.svg`), **Bend** (`crouch_,_to.svg`, an example with bent knees) and **Fall down** (`fall_over_,_to.svg`). They use the same pinned source and bundled license, preserve the original bytes and start as `needs-review`. **Legs** uses two native leg emoji. No earlier picture recipe or approval identity is changed.
 
-There are now **31 external picture mappings using 31 distinct SVG files**. Four new words remain without an exact selected image: **Knees** (the inspected symbol identifies one knee), **Toes** (a foot does not isolate toes), **Clumsy** (a fall alone does not establish the adjective) and **Find** (searching is not successful finding; the inspected Find symbol shows no found object). Together with the nine earlier gaps below, **13 words** use authored clues without a picture. See `TOY_FACTORY_NOVEMBER_21_22.md` for the complete source coverage.
+That release reached **31 external picture mappings using 31 distinct SVG files**. Four new words remained without an exact selected image: **Knees** (the inspected symbol identifies one knee), **Toes** (a foot does not isolate toes), **Clumsy** (a fall alone does not establish the adjective) and **Find** (searching is not successful finding; the inspected Find symbol shows no found object). Together with the nine earlier gaps below, it had **13 words** using authored clues without a picture. See `TOY_FACTORY_NOVEMBER_21_22.md` for the complete source coverage.
 
 ## November 15 release scope
 

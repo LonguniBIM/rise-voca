@@ -16,11 +16,17 @@ Settings retain `speechLang`, `voiceURI`, `voiceName`, `voiceLang`, `speed`, and
 
 Automatic and manual listening requests are labelled in Session details. A request does not prove that sound played or that the child heard it. Test voice, settings and picture previews never create learning evidence. No speech recognition or pronunciation score is used. Real Safari/iPadOS/Android voices and audible offline playback still need physical-device checks.
 
-## Latest weekly content: 2026.11.22.1
+## Latest weekly content: 2026.11.29.1
+
+Toy Factory Lessons **9 and 10** cover **28 and 29 November 2026**, in the newest week **23/11/2026-29/11/2026**, with printed class **RISE DBP_PK2_2606**. Lesson 9 has **16 distinct targets**: its six Core and eleven Key entries include Run in both columns. The app preserves **Run (core + key)** but asks and scores it once. Lesson 10, **Make a Robot**, has **25 targets** (11 Core + 14 Key) and adds **Fall apart, Put together, Stamp, Fold, Shrug and Twist**. Speaking, spelling and reading references remain parent-led and unscored.
+
+The library now has **58 full lessons, 30 weekly packs, five themes and 276 active ready items**. The new Stamp picture and Shrug emoji are reviewable candidates. See `docs/TOY_FACTORY_NOVEMBER_28_29.md` for exact coverage, source distinctions, image choices and preservation checks. Earlier lessons, history, voice settings and picture approvals remain compatible. Check CI and the deployed build marker for publication evidence.
+
+## Earlier weekly content: 2026.11.22.1
 
 Toy Factory Lessons **7 and 8** cover **21 and 22 November 2026**, in the newest week **16/11/2026-22/11/2026**. Both show the complete printed class **RISE DBP_PK2_2606**, while retaining the existing `PK2_2606` catalog key and `PK2` display names. Lesson 7 has **7 targets** (4 Core + 3 Key); Lesson 8 has **16 targets** (5 Core + 11 Key). Eight new items are **Legs, Knees, Toes, Raise, Bend, Clumsy, Fall down and Find**. In Lesson 8, Walk through Touch belong to Key Words; the shoulders/2 shoulders speaking example is preserved as an unscored source note, not an extra quiz target.
 
-The library now has **56 full lessons, 29 weekly packs, five themes and 270 active ready items**. This release adds three licensed SVG candidates for Raise, Bend and Fall down, plus a native plural Legs cue. See `docs/TOY_FACTORY_NOVEMBER_21_22.md` for source coverage, image choices and preservation details. Earlier lessons, saved sessions, voice settings and illustration approvals remain compatible. Check CI and the deployed build marker for publication evidence.
+That release had **56 full lessons, 29 weekly packs, five themes and 270 active ready items**. It added three licensed SVG candidates for Raise, Bend and Fall down, plus a native plural Legs cue. See `docs/TOY_FACTORY_NOVEMBER_21_22.md` for source coverage, image choices and preservation details. Earlier lessons, saved sessions, voice settings and illustration approvals remain compatible.
 
 ## Earlier weekly content: 2026.11.15.1
 
@@ -58,11 +64,11 @@ See `docs/PARENT_CONFIRMATIONS.md` for the exact decisions and preservation cont
 
 ## Illustrations
 
-Native emoji and original CSS remain in use where they clearly represent a word. **31 words now have licensed SVG pictures**, stored with the app for offline use: 28 mappings from Mulberry Symbols, two from Material Design Icons and one from Game-icons.net. Body parts shows three original symbols together. The November 22 additions illustrate Raise, Bend and Fall down; Legs uses two native leg emoji. All earlier picture recipes and the seven reference mappings are preserved.
+Native emoji and original CSS remain in use where they clearly represent a word. **32 words now have licensed SVG pictures**, stored with the app for offline use: 29 mappings from Mulberry Symbols, two from Material Design Icons and one from Game-icons.net. Body parts shows three original symbols together. The November 29 addition illustrates Stamp as a foot action; Shrug uses a native emoji. All earlier picture recipes and the seven reference mappings are preserved.
 
 Open **Parent & Settings > Review illustrations** to preview each candidate, inspect its meaning and source, and approve or reject it on this device. A new picture appears in lessons after approval. The Approve button waits until every SVG component loads successfully. Approval is specific to the word and exact picture; previews and review decisions never award learning credit. Emoji artwork can vary by device.
 
-Thirteen words still have no exact selected picture: Customer, White oak, Milkweed, Trace, Queen, Pepperonis, Snowball, Shoulders, Stretch, Knees, Toes, Clumsy and Find. Their authored clues remain usable. Earth uses an explicit soil/ground image, not a globe. Letter, numeral and solid-colour cards remain intrinsic stimuli. No font files or school scans are bundled.
+Seventeen words still have no exact selected picture: Customer, White oak, Milkweed, Trace, Queen, Pepperonis, Snowball, Shoulders, Stretch, Knees, Toes, Clumsy, Find, Fall apart, Put together, Fold and Twist. Their authored clues remain usable. Earth uses an explicit soil/ground image, not a globe. Letter, numeral and solid-colour cards remain intrinsic stimuli. No font files or school scans are bundled.
 
 See `docs/ILLUSTRATION_LIBRARIES.md` for accepted mappings, remaining gaps, source pins and authoring rules, and `THIRD_PARTY.md` for attribution and bundled licenses. Image files, notices and credits are included in the verified offline pack; lesson playback makes no third-party image requests. Image metadata exports contain local paths and provenance, not embedded image bytes.
 

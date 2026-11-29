@@ -6,7 +6,7 @@ The application uses native Unicode emoji rendered by the device's installed sys
 
 ## Bundled SVG illustrations
 
-The November 2026 lesson packs include selected SVG files from these libraries. Every SVG is copied unchanged from the pinned upstream revision. Per-word provenance, original source URL, license, SHA-256 and local path are in `data/lesson-packs/2026-11-15b-illustrations.json`, `data/lesson-packs/2026-11-22-toy-factory.json` and the generated `data/illustrations.json`. No remote image server is contacted while learning.
+The November 2026 lesson packs include selected SVG files from these libraries. Every SVG is copied unchanged from the pinned upstream revision. Per-word provenance, original source URL, license, SHA-256 and local path are in `data/lesson-packs/2026-11-15b-illustrations.json`, `data/lesson-packs/2026-11-22-toy-factory.json`, `data/lesson-packs/2026-11-29-toy-factory.json` and the generated `data/illustrations.json`. No remote image server is contacted while learning.
 
 | Library | Attribution | License | Pinned revision | Local notice |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ The November 2026 lesson packs include selected SVG files from these libraries. 
 | [Material Design Icons](https://pictogrammers.com/library/mdi/) | Pictogrammers contributors | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | `9e04201d4557e729822fb57f62a316c3dea1d4a8` | [Notice and license](assets/licenses/pictogrammers-license.txt) |
 | [Game-icons.net](https://game-icons.net/1x1/delapouite/igloo.html) | Igloo icon made by Delapouite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | `82d948812bfe3f269ef8f731dcdb07b08160edc4` | [Upstream notice](assets/licenses/game-icons-license.txt) |
 
-Mulberry covers 28 word mappings, including Body parts and the November 22 additions Raise, Bend and Fall down. Body parts is an app layout displaying three separate, unmodified Mulberry images: head, arms and feet. Each retains its attribution and CC BY-SA 4.0 terms. No flattened or edited derivative SVG is distributed. Any future derived Mulberry symbol must remain available under the same or a compatible license.
+Mulberry covers 29 word mappings, including Body parts, the November 22 additions Raise, Bend and Fall down, and the November 29 foot-action Stamp picture. Body parts is an app layout displaying three separate, unmodified Mulberry images: head, arms and feet. Each retains its attribution and CC BY-SA 4.0 terms. No flattened or edited derivative SVG is distributed. Any future derived Mulberry symbol must remain available under the same or a compatible license.
 
 The two Material Design Icons are Bottle and Mat. Neither is a brand or logo. The Game-icons.net file is Igloo. These notices and images are included in the offline bundle and accessible from Parent & Settings > Review illustrations. Following upstream source or license links requires a connection; reading bundled notices does not.
 

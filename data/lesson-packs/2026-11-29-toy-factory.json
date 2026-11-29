@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-toy-factory-week-2026-11-23",
+  "contentVersion": "2026.11.29.1",
+  "words": [
+    [
+      "fall-apart",
+      "Fall apart",
+      "rời ra thành từng bộ phận",
+      "The robot's arms and legs come off its body. What happens to the robot?",
+      [
+        "Put together",
+        "Stand up",
+        "Wake up"
+      ],
+      "Its parts are no longer joined together.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "put-together",
+      "Put together",
+      "lắp các bộ phận lại với nhau",
+      "The robot is in pieces. You join its parts to make it whole again. What do you do?",
+      [
+        "Take apart",
+        "Throw away",
+        "Knock down"
+      ],
+      "Connect the head, arms and legs to the body.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "stamp",
+      "Stamp",
+      "giậm chân",
+      "You bring one foot down hard on the floor and make a loud thump. What do you do?",
+      [
+        "Tiptoe",
+        "Sit",
+        "Wave"
+      ],
+      "Your foot hits the floor with a strong step.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "fold",
+      "Fold",
+      "gập, khoanh tay",
+      "You cross your arms over your chest. What do you do with your arms?",
+      [
+        "Raise",
+        "Wave",
+        "Clap"
+      ],
+      "Keep your arms crossed close to your body.",
+      "",
+      "toy-factory"
+    ],
+    [
+      "shrug",
+      "Shrug",
+      "nhún vai",
+      "You lift both shoulders as if to say I don't know. What do you do?",
+      [
+        "Nod",
+        "Clap",
+        "Kick"
+      ],
+      "Your shoulders move up and down.",
+      "🤷",
+      "toy-factory"
+    ],
+    [
+      "twist",
+      "Twist",
+      "xoay, vặn người",
+      "You keep your feet still and turn the top of your body to one side. What do you do?",
+      [
+        "Jump",
+        "Stamp",
+        "Clap"
+      ],
+      "Your shoulders turn while your feet stay facing forwards.",
+      "",
+      "toy-factory"
+    ]
+  ],
+  "illustrations": [
+    {
+      "id": "stamp",
+      "itemId": "stamp",
+      "kind": "svg",
+      "visual": "",
+      "provider": "Mulberry Symbols",
+      "creator": "Steve Lee / Mulberry Symbols",
+      "sourceUrl": "https://github.com/mulberrysymbols/mulberry-symbols/blob/9cbab9f400c5de44e2bc58839cca07294aadb086/EN/stamp_,_to.svg",
+      "sourceVersion": "9cbab9f400c5de44e2bc58839cca07294aadb086",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licensePath": "assets/licenses/mulberry-license.txt",
+      "assetPath": "assets/illustrations/mulberry/stamp-5450a150c301.svg",
+      "sha256": "5450a150c30180a04f7412e500ffeeeb89d162b97f93f3d040f10cf9a4d47593",
+      "attribution": "Mulberry Symbols by Steve Lee / Mulberry Symbols. CC-BY-SA-4.0. Original SVG, unchanged.",
+      "styleVersion": "local-svg-v1",
+      "status": "needs-review",
+      "reason": "",
+      "selectionNote": "A raised foot with a downward arrow depicts stamping the foot. The Toy Factory body-action lesson provides this sense of Stamp; the source lists the bare word. It does not depict an ink or postage stamp."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pk2-2606-t5-l9",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 9,
+      "name": "PK2_5 - Toy Factory_9",
+      "date": "2026-11-28",
+      "title": "Exploration: Legs, Knees, Toes, Foot/Feet, Walk, Jump, Run, Legs, Knees and Toes",
+      "song": "Hokey Pokey",
+      "core": [
+        "legs",
+        "knees",
+        "toes",
+        "run",
+        "foot",
+        "feet"
+      ],
+      "key": [
+        "raise",
+        "bend",
+        "touch",
+        "walk",
+        "jump",
+        "run",
+        "robot",
+        "clumsy",
+        "fall-down",
+        "find",
+        "frog"
+      ],
+      "sourceQuestions": [
+        "What are these?",
+        "How many ... do you have?",
+        "Can you spell (legs)...?",
+        "Can you raise your legs/bend your knees/touch your toes?",
+        "What is this?",
+        "What are they?",
+        "Can you run?",
+        "Show me your (legs) ..."
+      ],
+      "sourceAnswers": [
+        "These/They are my ...",
+        "I have 2 legs...",
+        "(L-E-G-S)",
+        "Yes, I can.",
+        "This is my ...",
+        "They/These are my ... (legs)",
+        "Yes, I can.",
+        "These are my (legs) ..."
+      ],
+      "sourceNotes": "The sheet prints six Core entries and eleven Key entries. Run appears in both lists, so there are sixteen different vocabulary targets. Run is marked core + key and practised once in this lesson. The repeated title wording and both These/They and They/These answer patterns are retained. Speaking, actions and spelling are parent-led and unscored.",
+      "reading": "Parent-led home reading: Toy Factory. Reread the opening chapters and review the head, shoulders, neck, arms, hands, fingers and feet, together with running, walking and jumping. This summarizes the printed reading instruction; the original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRF6QT5bCxJFriRieHDtfrbN7lo97BtOUalU.jpg",
+        "sha256": "7e881b2298a6884fde9422d674eb9c869483544e69e77589162afcb6d07cd55f",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedTitle": "Exploration Legs, Knees, Toes Foot/Feet, Walk, Jump, Run, Legs, Knees and Toes",
+        "printedCoreWords": "legs; knees; toes | run; foot; feet",
+        "printedKeyWords": "raise; bend; touch; walk; jump; run | robot; clumsy; fall down; find; frog",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image. Read each vocabulary area column by column, left to right and top to bottom. Preserve the complete printed class separately from the existing PK2_2606 catalog key. Run is printed in both Core and Key lists: preserve both roles and source entries with one distinct scored target. The display title adds a colon after Exploration and a comma before Foot/Feet without deleting repeated words. Preserve I have 2 legs without parentheses, These/They and They/These, and both Yes, I can answers. Normalize display capitalization, spacing, line wrapping, ellipses and terminal punctuation only. Speaking and spelling remain unscored. Home reading is summarized in English without adding body parts absent from its printed instruction. All vocabulary is legible; original scans are not published."
+      }
+    },
+    {
+      "id": "pk2-2606-t5-l10",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 10,
+      "name": "PK2_5 - Toy Factory_10",
+      "date": "2026-11-29",
+      "title": "Make a Robot",
+      "song": "Hokey Pokey",
+      "core": [
+        "head",
+        "shoulders",
+        "neck",
+        "arms",
+        "hands",
+        "fingers",
+        "foot",
+        "feet",
+        "legs",
+        "knees",
+        "toes"
+      ],
+      "key": [
+        "robot",
+        "toy-factory",
+        "clumsy",
+        "fall-apart",
+        "put-together",
+        "stamp",
+        "fold",
+        "walk",
+        "run",
+        "jump",
+        "touch",
+        "stretch",
+        "shrug",
+        "twist"
+      ],
+      "sourceQuestions": [
+        "What is this?",
+        "What are they?",
+        "Can you run?",
+        "How many ... (shoulders) do you have?",
+        "Show me your ... (legs)",
+        "Can you spell ... (knees)?"
+      ],
+      "sourceAnswers": [
+        "This is my ...",
+        "These/They are my ...",
+        "Yes, I can.",
+        "I have ... (2 shoulders)",
+        "These are my ... (legs)",
+        "(K-N-E-E-S)"
+      ],
+      "sourceNotes": "Practise all eleven body-part Core Words and fourteen Key Words. The action examples use Stamp with the feet, Fold with the arms, Shrug with the shoulders and Twist with the body. These contexts follow the body-action theme; the sheet prints the verbs without complements. Shoulders is a Core Word in this lesson. Speaking and spelling are parent-led and unscored. The reading paragraph has cropped edges, so only its visible story is summarized below.",
+      "sourceWarnings": [
+        {
+          "code": "TOY-L10-READING-CROP",
+          "scope": "unscored-reading-reference",
+          "blocksVocabulary": false,
+          "message": "The home-reading paragraph has clipped edge text. Its visible story is summarized without reconstructing the missing wording. All twenty-five vocabulary targets are legible."
+        }
+      ],
+      "reading": "Parent-led home reading: Toy Factory. Summary of the visible story: after its parts are put back together, the robot can move again. It falls once more and its parts come apart. The original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRF6QT8QM76Y6fNTQXrSd0TwVJjdkucer1OK.jpg",
+        "sha256": "665a9ab2863be4db9375d2f2faa4022549ece66fea28fd66746b75c7a91bcecc",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedTitle": "Make a Robot",
+        "printedCoreWords": "head; shoulders; neck; arms; hands | fingers; foot; feet; legs; knees; toes",
+        "printedKeyWords": "robot; toy factory; clumsy; fall apart; put together; stamp; fold | walk; run; jump; touch; stretch; shrug; twist",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image. Read both Core columns and both Key columns, left to right and top to bottom. Preserve the complete printed class, plural body-part forms, phrases Fall apart and Put together, source question wording and K-N-E-E-S. Normalize display capitalization, spacing, line wrapping, ellipses and terminal punctuation only. Stamp and Fold have no printed complements; authored clues select feet and arms respectively from the body-action context, not from an explicit source definition. Shoulders is a listed Core target, so its speaking example is not an out-of-list warning. Do not expand this lesson to a union of previous vocabulary. Home reading is summarized only from visible text because its edges are clipped. All vocabulary is legible; original scans are not published."
+      }
+    }
+  ]
+}

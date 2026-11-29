@@ -39,6 +39,44 @@ NOVEMBER_LESSONS = [
      'references': ['What are these/they?', 'How many (shoulders)',
                     '(2 shoulders)', '(K-N-E-E-S)']},
 ]
+# These unique target lists are literal source expectations, not a copy of the
+# catalog's role-merging algorithm. Run is printed in both lists in Lesson 9.
+NOVEMBER_29_LESSONS = [
+    {'id': 'pk2-2606-t5-l9', 'name': 'PK2_5 - Toy Factory_9', 'count': 16,
+     'printed_class': 'RISE DBP_PK2_2606', 'number': 9, 'screenshot_prefix': 'november29',
+     'targets': [
+         ('legs', 'Legs', ['core']), ('knees', 'Knees', ['core']), ('toes', 'Toes', ['core']),
+         ('run', 'Run', ['core', 'key']), ('foot', 'Foot', ['core']), ('feet', 'Feet', ['core']),
+         ('raise', 'Raise', ['key']), ('bend', 'Bend', ['key']), ('touch', 'Touch', ['key']),
+         ('walk', 'Walk', ['key']), ('jump', 'Jump', ['key']), ('robot', 'Robot', ['key']),
+         ('clumsy', 'Clumsy', ['key']), ('fall-down', 'Fall down', ['key']),
+         ('find', 'Find', ['key']), ('frog', 'Frog', ['key'])],
+     'source_core': ['Legs', 'Knees', 'Toes', 'Run', 'Foot', 'Feet'],
+     'source_key': ['Raise', 'Bend', 'Touch', 'Walk', 'Jump', 'Run',
+                    'Robot', 'Clumsy', 'Fall down', 'Find', 'Frog'],
+     'references': ['28/11/2026', 'I have 2 legs', 'They/These are my', '(L-E-G-S)'],
+     'yes_count': 2},
+    {'id': 'pk2-2606-t5-l10', 'name': 'PK2_5 - Toy Factory_10', 'count': 25,
+     'printed_class': 'RISE DBP_PK2_2606', 'number': 10, 'screenshot_prefix': 'november29',
+     'targets': [
+         ('head', 'Head', ['core']), ('shoulders', 'Shoulders', ['core']), ('neck', 'Neck', ['core']),
+         ('arms', 'Arms', ['core']), ('hands', 'Hands', ['core']), ('fingers', 'Fingers', ['core']),
+         ('foot', 'Foot', ['core']), ('feet', 'Feet', ['core']), ('legs', 'Legs', ['core']),
+         ('knees', 'Knees', ['core']), ('toes', 'Toes', ['core']),
+         ('robot', 'Robot', ['key']), ('toy-factory', 'Toy factory', ['key']),
+         ('clumsy', 'Clumsy', ['key']), ('fall-apart', 'Fall apart', ['key']),
+         ('put-together', 'Put together', ['key']), ('stamp', 'Stamp', ['key']), ('fold', 'Fold', ['key']),
+         ('walk', 'Walk', ['key']), ('run', 'Run', ['key']), ('jump', 'Jump', ['key']),
+         ('touch', 'Touch', ['key']), ('stretch', 'Stretch', ['key']),
+         ('shrug', 'Shrug', ['key']), ('twist', 'Twist', ['key'])],
+     'source_core': ['Head', 'Shoulders', 'Neck', 'Arms', 'Hands', 'Fingers',
+                     'Foot', 'Feet', 'Legs', 'Knees', 'Toes'],
+     'source_key': ['Robot', 'Toy factory', 'Clumsy', 'Fall apart', 'Put together', 'Stamp', 'Fold',
+                    'Walk', 'Run', 'Jump', 'Touch', 'Stretch', 'Shrug', 'Twist'],
+     'references': ['29/11/2026', 'Make a Robot', 'What are they?',
+                    '(shoulders) do you have?', '(2 shoulders)', '(K-N-E-E-S)'],
+     'yes_count': 1},
+]
 INSTALL_STATES = """(() => {
   window.__illustrationInstallStates = [];
   const register = navigator.serviceWorker.register.bind(navigator.serviceWorker);
@@ -218,16 +256,24 @@ def run(report):
                 card.locator('summary').click()
                 expect(card).to_contain_text('Original class: ' + lesson.get('printed_class', 'PK2_2606'))
                 expect(card.locator('.vocab-list span')).to_have_count(lesson['count'])
-                expected_targets = [(item, word, role) for role in ('core', 'key')
-                                    for item, word in lesson.get(role, [])]
+                expected_targets = lesson.get('targets') or [
+                    (item, word, [role]) for role in ('core', 'key') for item, word in lesson.get(role, [])]
                 if expected_targets:
                     expect(card.locator('.vocab-list span')).to_have_text(
-                        [word + ' (' + role + ')' for _, word, role in expected_targets])
+                        [word + ' (' + ' + '.join(roles) + ')' for _, word, roles in expected_targets])
                     for reference in lesson['references']:
                         expect(card).to_contain_text(reference)
+                    if 'source_core' in lesson:
+                        source = next(l for l in library['lessons'] if l['id'] == lesson['id'])
+                        assert source['sourceCoreWords'] == lesson['source_core']
+                        assert source['sourceKeyWords'] == lesson['source_key']
+                        assert all(w['code'] != 'TOY-L8-SHOULDERS-SPEAKING'
+                                   for w in source.get('sourceWarnings', []))
+                        expect(card.get_by_text('Yes, I can.', exact=True)).to_have_count(lesson['yes_count'])
                     no_overflow(page, 'source card: ' + lesson['id'])
                     card.screenshot(path=str(report.parent / (
-                        'november22-lesson' + str(lesson['number']) + '-source-phone.png')))
+                        lesson.get('screenshot_prefix', 'november22') + '-lesson'
+                        + str(lesson['number']) + '-source-phone.png')))
                 card.get_by_role('button', name="Let's learn", exact=True).click()
                 expect(page.locator('.answer')).to_have_count(4)
                 current = session(state(page), lesson)
@@ -236,7 +282,7 @@ def run(report):
                 if expected_targets:
                     assert [(q['question']['itemId'], q['question']['word'], q['question']['roles'])
                             for q in current['questions']] == [
-                                (item, word, [role]) for item, word, role in expected_targets]
+                                (item, word, roles) for item, word, roles in expected_targets]
                     assert all(q['question']['lessonIds'] == [lesson['id']]
                                and q['question']['topicId'] == 'toy-factory'
                                and q['attempts'] == [] and q['firstCorrect'] is None
@@ -294,8 +340,8 @@ def run(report):
                         ok(f'all {len(pictures)} SVG previews decode, expose credits and create no learning history')
 
                         nav(page, 'My lessons')
-                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-16 to 2026-11-22')
-                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-16')
+                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-23 to 2026-11-29')
+                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-23')
                         expect(page.locator('#toast')).to_be_hidden(timeout=10000)
                         for lesson in NOVEMBER_LESSONS:
                             previous = {s['id']: s['questions'] for s in state(page)['sessions']}
@@ -318,6 +364,49 @@ def run(report):
                             assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
                                        if s['id'] in previous)
                         ok('November 21/22 lessons keep 7/16 targets, source roles/class, speaking exceptions and independent resume')
+
+                        for lesson in NOVEMBER_29_LESSONS:
+                            previous = {s['id']: s['questions'] for s in state(page)['sessions']}
+                            current = play(page, lesson)
+                            if lesson['number'] == 9:
+                                # Reach the one Run question through normal user actions.
+                                for index in range(3):
+                                    nav(page, 'Skip for now')
+                                    advanced = saved(page, lambda s: session(s, lesson)['index'] == index + 1,
+                                                     'next L9 target')
+                                    current = session(advanced, lesson)
+                                assert current['questions'][3]['question']['itemId'] == 'run'
+                                assert current['questions'][3]['question']['roles'] == ['core', 'key']
+                                expect(page.locator('#question-text')).to_have_text(items['run']['question']['question'])
+                            for width, height in [(390, 844), (768, 1024)]:
+                                page.set_viewport_size({'width': width, 'height': height})
+                                no_overflow(page, (lesson['id'], width))
+                                expect(page.locator('.answer')).to_have_count(4)
+                                if width == 390:
+                                    page.locator('.quiz-shell').screenshot(path=str(report.parent / (
+                                        'november29-lesson' + str(lesson['number']) + '-quiz-phone.png')))
+                            page.set_viewport_size({'width': 390, 'height': 844})
+                            if lesson['number'] == 9:
+                                correct = current['questions'][3]['question']['correctOptionId']
+                                page.locator('[data-option-id=' + json.dumps(correct) + ']').click()
+                                scored = saved(page, lambda s: session(s, lesson)['questions'][3]['firstCorrect'] is not None,
+                                               'one first-correct record for dual-role Run')
+                                current = session(scored, lesson)
+                                assert sum(q['question']['itemId'] == 'run' for q in current['questions']) == 1
+                                assert sum(q['firstCorrect'] is not None for q in current['questions']) == 1
+                                assert len(current['questions'][3]['attempts']) == 1
+                                expect(page.locator('.feedback.success')).to_be_visible()
+                                expect(page.locator('.answer:enabled')).to_have_count(0)
+                            pause(page)
+                            resume(page, lesson)
+                            resumed = saved(page, lambda s: not session(s, lesson)['paused'],
+                                            'resumed ' + lesson['id'])
+                            assert session(resumed, lesson)['id'] == current['id']
+                            assert session(resumed, lesson)['questions'] == current['questions']
+                            pause(page)
+                            assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
+                                       if s['id'] in previous)
+                        ok('November 28/29 lessons keep 16/25 targets, both Run roles, one Run score and independent resume')
 
                         play(page, LESSONS[0])
                         current = session(state(page), LESSONS[0])

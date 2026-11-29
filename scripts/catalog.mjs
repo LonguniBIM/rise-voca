@@ -76,7 +76,16 @@ export function loadCatalog(root, {throughFile = null} = {}) {
     for(const definition of pack.lessons){
       if(library.lessons.some(l=>l.id===definition.id))throw new Error('Duplicate lesson: '+definition.id);
       const {core,key,source,metadataIssue,...details}=definition,sourceId='source-'+definition.id;
-      const targets=[...core.map(itemId=>({itemId,role:'core'})),...key.map(itemId=>({itemId,role:'key'}))];
+      const targetMap=new Map();
+      for(const [role,ids]of [['core',core],['key',key]]){
+        if(new Set(ids).size!==ids.length)throw new Error('Duplicate '+role+' target in lesson: '+definition.id);
+        for(const itemId of ids){
+          const target=targetMap.get(itemId);
+          if(target)target.roles=['core','key'];
+          else targetMap.set(itemId,{itemId,role});
+        }
+      }
+      const targets=[...targetMap.values()];
       const lesson={...details,sourceId,targets,sourceCoreWords:core.map(id=>items.get(id)?.originalText),sourceKeyWords:key.map(id=>items.get(id)?.originalText)};
       library.lessons.push(lesson);library.sources.push({id:sourceId,type:'parent-supplied lesson image',date:lesson.date,class:lesson.classId,title:lesson.title,...source,pack:file,distribution:'Vocabulary transcription only. Original scans are not published.'});
       for(const {itemId}of targets){const item=items.get(itemId);if(!item)throw new Error('Unknown target '+itemId);if(!item.sourceRefs.includes(sourceId))item.sourceRefs.push(sourceId);}

@@ -41,6 +41,7 @@ export function validateLibrary(lib) {
   for (const lesson of lib.lessons) {
     insist(lesson.targets.length > 0 && new Set(lesson.targets.map(t => t.itemId)).size === lesson.targets.length, 'Empty/duplicate lesson targets');
     insist(lesson.targets.every(t => items.has(t.itemId) && ['core','key'].includes(t.role)), 'Missing target or role');
+    insist(lesson.targets.every(t => t.roles === undefined || (Array.isArray(t.roles) && t.roles.length === 2 && t.roles[0] === t.role && new Set(t.roles).size === 2 && t.roles.every(role => ['core','key'].includes(role)))), 'Invalid target roles');
     insist(lib.topics.some(t => t.id === lesson.topicId), 'Missing topic');
   }
   return true;
@@ -62,7 +63,7 @@ export function questionPool(lib, lessonIds, mode = 'review', practiceIds = null
     const item = lib.items.find(i => i.id === target.itemId);
     if (item.status !== 'ready' || (practiceIds && !practiceIds.has(item.id))) continue;
     if (!pool.has(item.id)) pool.set(item.id, {...clone(item.question), meaning: item.meaning, sourceRefs: clone(item.sourceRefs), topicId: lesson.topicId, topicIds: [], lessonIds: [], lessonNames: [], roles: []});
-    const q = pool.get(item.id); if (!q.topicIds.includes(lesson.topicId)) q.topicIds.push(lesson.topicId); q.lessonIds.push(lesson.id); q.lessonNames.push(lesson.name); q.roles.push(target.role);
+    const q = pool.get(item.id); if (!q.topicIds.includes(lesson.topicId)) q.topicIds.push(lesson.topicId); q.lessonIds.push(lesson.id); q.lessonNames.push(lesson.name); q.roles.push(...(target.roles||[target.role]));
   }
   // Case matters for explicit uppercase/lowercase learning targets.
   if (mode === 'lesson') return [...pool.values()];
