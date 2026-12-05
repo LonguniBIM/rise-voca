@@ -77,6 +77,62 @@ NOVEMBER_29_LESSONS = [
                     '(shoulders) do you have?', '(2 shoulders)', '(K-N-E-E-S)'],
      'yes_count': 1},
 ]
+# Literal expectations from the December 5 and 6 sheets. Lesson 12 leaves its
+# class cell empty; the PK2_2606 catalog grouping is not a printed source value.
+DECEMBER_LESSONS = [
+    {'id': 'pk2-2606-t5-l11', 'name': 'PK2_5 - Toy Factory_11', 'count': 20,
+     'printed_class': 'RISE DBP_PK2_2606', 'source_printed_class': 'RISE DBP_PK2_2606',
+     'number': 11, 'screenshot_prefix': 'december06', 'capture_tablet': True,
+     'targets': [
+         ('head', 'Head', ['core']), ('shoulders', 'Shoulders', ['core']), ('neck', 'Neck', ['core']),
+         ('arms', 'Arms', ['core']), ('hands', 'Hands', ['core']), ('fingers', 'Fingers', ['core']),
+         ('foot', 'Foot', ['core']), ('feet', 'Feet', ['core']), ('legs', 'Legs', ['core']),
+         ('knees', 'Knees', ['core']), ('toes', 'Toes', ['core']),
+         ('animals', 'Animals', ['key']), ('deer', 'Deer', ['key']), ('beaver', 'Beaver', ['key']),
+         ('flamingo', 'Flamingo', ['key']), ('alligator', 'Alligator', ['key']),
+         ('body-parts', 'Body parts', ['key']), ('walk', 'Walk', ['key']),
+         ('run', 'Run', ['key']), ('jump', 'Jump', ['key'])],
+     'source_core': ['Head', 'Shoulders', 'Neck', 'Arms', 'Hands', 'Fingers',
+                     'Foot', 'Feet', 'Legs', 'Knees', 'Toes'],
+     'source_key': ['Animals', 'Deer', 'Beaver', 'Flamingo', 'Alligator',
+                    'Body parts', 'Walk', 'Run', 'Jump'],
+     'source_questions': ['What is this?', 'What are they?', 'Can you run?',
+                          'How many ... do you have?', 'Show me your ...', 'Can you spell ...?'],
+     'source_answers': ['This is my ...', 'These/They are my ...', 'Yes, I can.',
+                        'I have ... (2 shoulders)', 'These are my ... (legs)', '(K-N-E-E-S)'],
+     'references': ['05/12/2026', 'Body Parts of Animals', 'How many ... do you have?',
+                    'Show me your ...', 'Can you spell ...?', '(2 shoulders)', '(K-N-E-E-S)'],
+     'yes_count': 1, 'animals_index': 11},
+    {'id': 'pk2-2606-t5-l12', 'name': 'PK2_5 - Toy Factory_12', 'count': 31,
+     'printed_class': 'Not printed', 'source_printed_class': '',
+     'number': 12, 'screenshot_prefix': 'december06', 'capture_tablet': True,
+     'targets': [
+         ('head', 'Head', ['core']), ('shoulders', 'Shoulders', ['core']), ('neck', 'Neck', ['core']),
+         ('arms', 'Arms', ['core']), ('hands', 'Hands', ['core']), ('fingers', 'Fingers', ['core']),
+         ('foot', 'Foot', ['core']), ('feet', 'Feet', ['core']), ('legs', 'Legs', ['core']),
+         ('knees', 'Knees', ['core']), ('toes', 'Toes', ['core']),
+         ('robot', 'Robot', ['key']), ('toy-factory', 'Toy factory', ['key']),
+         ('clumsy', 'Clumsy', ['key']), ('fall-apart', 'Fall apart', ['key']),
+         ('put-together', 'Put together', ['key']), ('stamp', 'Stamp', ['key']), ('fold', 'Fold', ['key']),
+         ('stretch', 'Stretch', ['key']), ('shrug', 'Shrug', ['key']), ('twist', 'Twist', ['key']),
+         ('animals', 'Animals', ['key']), ('deer', 'Deer', ['key']), ('beaver', 'Beaver', ['key']),
+         ('flamingo', 'Flamingo', ['key']), ('alligator', 'Alligator', ['key']),
+         ('body-parts', 'Body parts', ['key']), ('touch', 'Touch', ['key']),
+         ('walk', 'Walk', ['key']), ('run', 'Run', ['key']), ('jump', 'Jump', ['key'])],
+     'source_core': ['Head', 'Shoulders', 'Neck', 'Arms', 'Hands', 'Fingers',
+                     'Foot', 'Feet', 'Legs', 'Knees', 'Toes'],
+     'source_key': ['Robot', 'Toy factory', 'Clumsy', 'Fall apart', 'Put together', 'Stamp', 'Fold',
+                    'Stretch', 'Shrug', 'Twist', 'Animals', 'Deer', 'Beaver', 'Flamingo', 'Alligator',
+                    'Body parts', 'Touch', 'Walk', 'Run', 'Jump'],
+     'source_questions': ['What is this?', 'What are they?', 'Can you run?',
+                          'How many ... do you have?', 'Show me your ...', 'Can you spell ...?'],
+     'source_answers': ['This is my ...', 'These/They are my ...', 'Yes, I can.',
+                        'I have ... (2 shoulders)', 'These are my ... (legs)', '(K-N-E-E-S)'],
+     'references': ['06/12/2026', 'Exploration: Make a Robot and Body Parts of Animals',
+                    'How many ... do you have?', 'Show me your ...', 'Can you spell ...?',
+                    '(2 shoulders)', '(K-N-E-E-S)'],
+     'yes_count': 1, 'animals_index': 21},
+]
 INSTALL_STATES = """(() => {
   window.__illustrationInstallStates = [];
   const register = navigator.serviceWorker.register.bind(navigator.serviceWorker);
@@ -270,10 +326,27 @@ def run(report):
                         assert all(w['code'] != 'TOY-L8-SHOULDERS-SPEAKING'
                                    for w in source.get('sourceWarnings', []))
                         expect(card.get_by_text('Yes, I can.', exact=True)).to_have_count(lesson['yes_count'])
+                        if 'source_printed_class' in lesson:
+                            assert source['printedClass'] == lesson['source_printed_class']
+                            assert source['classId'] == 'PK2_2606'
+                            assert source['sourceQuestions'] == lesson['source_questions']
+                            assert source['sourceAnswers'] == lesson['source_answers']
+                            assert all(w['code'] != 'TOY-L10-READING-CROP'
+                                       for w in source.get('sourceWarnings', []))
+                            if not lesson['source_printed_class']:
+                                expect(card).not_to_contain_text('Original class: RISE DBP_PK2_2606')
+                                expect(card).not_to_contain_text('Original class: PK2_2606')
                     no_overflow(page, 'source card: ' + lesson['id'])
                     card.screenshot(path=str(report.parent / (
                         lesson.get('screenshot_prefix', 'november22') + '-lesson'
                         + str(lesson['number']) + '-source-phone.png')))
+                    if lesson.get('capture_tablet'):
+                        page.set_viewport_size({'width': 768, 'height': 1024})
+                        no_overflow(page, 'tablet source card: ' + lesson['id'])
+                        card.screenshot(path=str(report.parent / (
+                            lesson['screenshot_prefix'] + '-lesson' + str(lesson['number'])
+                            + '-source-tablet.png')))
+                        page.set_viewport_size({'width': 390, 'height': 844})
                 card.get_by_role('button', name="Let's learn", exact=True).click()
                 expect(page.locator('.answer')).to_have_count(4)
                 current = session(state(page), lesson)
@@ -340,8 +413,8 @@ def run(report):
                         ok(f'all {len(pictures)} SVG previews decode, expose credits and create no learning history')
 
                         nav(page, 'My lessons')
-                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-23 to 2026-11-29')
-                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-23')
+                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-30 to 2026-12-06')
+                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-30')
                         expect(page.locator('#toast')).to_be_hidden(timeout=10000)
                         for lesson in NOVEMBER_LESSONS:
                             previous = {s['id']: s['questions'] for s in state(page)['sessions']}
@@ -407,6 +480,84 @@ def run(report):
                             assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
                                        if s['id'] in previous)
                         ok('November 28/29 lessons keep 16/25 targets, both Run roles, one Run score and independent resume')
+
+                        nav(page, 'Parent & Settings')
+                        before_native_preview = state(page)
+                        for item_id, glyphs in [('animals', '🐕🐈'), ('beaver', '🦫'), ('flamingo', '🦩')]:
+                            record = next(r for r in registry['records'] if r['itemId'] == item_id)
+                            assert record['kind'] == 'emoji' and record['visual'] == glyphs
+                            card = gallery_card(page, record)
+                            expect(card.locator('.tag')).to_have_text('needs-review')
+                            visual = card.locator('.scene-main')
+                            expect(visual).to_have_text(glyphs)
+                            if item_id == 'animals':
+                                expect(card.locator('.scene-main.multiple')).to_have_text(glyphs)
+                            for width, height in [(390, 844), (768, 1024)]:
+                                page.set_viewport_size({'width': width, 'height': height})
+                                no_overflow(page, ('native preview', item_id, width))
+                                bounds = visual.evaluate('''node => ({
+                                    width: node.scrollWidth, height: node.scrollHeight,
+                                    ringWidth: node.parentElement.clientWidth,
+                                    ringHeight: node.parentElement.clientHeight
+                                })''')
+                                assert bounds['width'] <= bounds['ringWidth'], (item_id, width, bounds)
+                                assert bounds['height'] <= bounds['ringHeight'], (item_id, width, bounds)
+                                if item_id == 'animals' and width == 390:
+                                    card.screenshot(path=str(report.parent / 'december06-animals-gallery-phone.png'),
+                                                    animations='disabled')
+                            page.set_viewport_size({'width': 390, 'height': 844})
+                        cloudy = next(r for r in registry['records'] if r['itemId'] == 'cloudy')
+                        assert cloudy['kind'] == 'emoji' and cloudy['visual'] == '☁️'
+                        cloud_card = gallery_card(page, cloudy)
+                        expect(cloud_card.locator('.scene-main:not(.multiple)')).to_have_text('☁️')
+                        after_native_preview = state(page)
+                        assert after_native_preview['sessions'] == before_native_preview['sessions']
+                        assert meta(after_native_preview, 'image-reviews') == meta(before_native_preview, 'image-reviews')
+                        nav(page, 'My lessons')
+
+                        for lesson in DECEMBER_LESSONS:
+                            previous = {s['id']: s['questions'] for s in state(page)['sessions']}
+                            current = play(page, lesson)
+                            # Reach the new category through the ordinary quiz flow, including
+                            # round breaks. Repeated vocabulary must remain a separate lesson.
+                            for index in range(lesson['animals_index']):
+                                nav(page, 'Skip for now')
+                                advanced = saved(page, lambda s: session(s, lesson)['index'] == index + 1,
+                                                 'next December target')
+                                current = session(advanced, lesson)
+                                if current['phase'] == 'break':
+                                    page.get_by_role('button', name='Continue to round ', exact=False).click()
+                                expect(page.locator('.answer')).to_have_count(4)
+                            animal_question = current['questions'][lesson['animals_index']]
+                            assert animal_question['question']['itemId'] == 'animals'
+                            fallback(page, items['animals']['question']['question'])
+                            for width, height in [(390, 844), (768, 1024)]:
+                                page.set_viewport_size({'width': width, 'height': height})
+                                no_overflow(page, (lesson['id'], width))
+                                expect(page.locator('.answer')).to_have_count(4)
+                                suffix = 'phone' if width == 390 else 'tablet'
+                                page.locator('.quiz-shell').screenshot(path=str(report.parent / (
+                                    'december06-lesson' + str(lesson['number']) + '-quiz-' + suffix + '.png')))
+                            page.set_viewport_size({'width': 390, 'height': 844})
+                            correct = animal_question['question']['correctOptionId']
+                            page.locator('[data-option-id=' + json.dumps(correct) + ']').click()
+                            scored = saved(page, lambda s: session(s, lesson)['questions'][
+                                lesson['animals_index']]['firstCorrect'] is not None,
+                                'separate Animals result for ' + lesson['id'])
+                            current = session(scored, lesson)
+                            assert sum(q['firstCorrect'] is not None for q in current['questions']) == 1
+                            assert len(current['questions'][lesson['animals_index']]['attempts']) == 1
+                            expect(page.locator('.answer:enabled')).to_have_count(0)
+                            pause(page)
+                            resume(page, lesson)
+                            resumed = saved(page, lambda s: not session(s, lesson)['paused'],
+                                            'resumed ' + lesson['id'])
+                            assert session(resumed, lesson)['id'] == current['id']
+                            assert session(resumed, lesson)['questions'] == current['questions']
+                            pause(page)
+                            assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
+                                       if s['id'] in previous)
+                        ok('December 5/6 lessons keep 20/31 targets, native previews, literal source/class metadata and independent scoring/resume')
 
                         play(page, LESSONS[0])
                         current = session(state(page), LESSONS[0])
@@ -490,6 +641,14 @@ def run(report):
                         resume(page, LESSONS[1])
                         loaded_images(page.locator('.quiz-shell'), head, base)
                         assert session(state(page), LESSONS[1])['questions'] == session(before_close, LESSONS[1])['questions']
+                        pause(page)
+                        for lesson in DECEMBER_LESSONS:
+                            resume(page, lesson)
+                            assert session(state(page), lesson)['questions'] == session(before_close, lesson)['questions']
+                            expect(page.locator('#question-text')).to_have_text(items['animals']['question']['question'])
+                            expect(page.locator('.feedback.success')).to_be_visible()
+                            expect(page.locator('.answer:enabled')).to_have_count(0)
+                            pause(page)
                         ok('browser close and offline reopen retain SVG decisions, decoded pictures and first-correct history')
                         context.close()
 

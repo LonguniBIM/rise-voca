@@ -16,11 +16,17 @@ Settings retain `speechLang`, `voiceURI`, `voiceName`, `voiceLang`, `speed`, and
 
 Automatic and manual listening requests are labelled in Session details. A request does not prove that sound played or that the child heard it. Test voice, settings and picture previews never create learning evidence. No speech recognition or pronunciation score is used. Real Safari/iPadOS/Android voices and audible offline playback still need physical-device checks.
 
-## Latest weekly content: 2026.11.29.1
+## Latest weekly content: 2026.12.06.1
+
+Toy Factory Lessons **11 and 12** cover **5 and 6 December 2026**, in the newest week **30/11/2026-06/12/2026**. **Body Parts of Animals** has **20 targets** (11 Core + 9 Key); **Exploration: Make a Robot and Body Parts of Animals** has **31 targets** (11 Core + 20 Key). Both retain their printed vocabulary order, open speaking prompts and home-reading instructions. Lesson 11 prints **RISE DBP_PK2_2606**; Lesson 12 leaves its class cell blank. The latter displays **Original class: Not printed**, with its `PK2_2606` catalog grouping explicitly identified as an inference from the accompanying sheet and lesson sequence.
+
+The library now has **60 full lessons, 31 weekly packs, five themes and 280 active ready items**. Four new items are **Animals, Beaver, Flamingo and Alligator**; Deer and all other shared words reuse their existing meanings and picture identities. New native candidates show two animals, a beaver and a flamingo. Alligator uses its authored clue while an import-compatible illustration remains unavailable. See `docs/TOY_FACTORY_DECEMBER_5_6.md` for complete source coverage, sense choices and preservation checks. Earlier lessons, history, voice settings and picture approvals remain compatible.
+
+## Earlier weekly content: 2026.11.29.1
 
 Toy Factory Lessons **9 and 10** cover **28 and 29 November 2026**, in the newest week **23/11/2026-29/11/2026**, with printed class **RISE DBP_PK2_2606**. Lesson 9 has **16 distinct targets**: its six Core and eleven Key entries include Run in both columns. The app preserves **Run (core + key)** but asks and scores it once. Lesson 10, **Make a Robot**, has **25 targets** (11 Core + 14 Key) and adds **Fall apart, Put together, Stamp, Fold, Shrug and Twist**. Speaking, spelling and reading references remain parent-led and unscored.
 
-The library now has **58 full lessons, 30 weekly packs, five themes and 276 active ready items**. The new Stamp picture and Shrug emoji are reviewable candidates. See `docs/TOY_FACTORY_NOVEMBER_28_29.md` for exact coverage, source distinctions, image choices and preservation checks. Earlier lessons, history, voice settings and picture approvals remain compatible. Check CI and the deployed build marker for publication evidence.
+That release had **58 full lessons, 30 weekly packs, five themes and 276 active ready items**. The new Stamp picture and Shrug emoji are reviewable candidates. See `docs/TOY_FACTORY_NOVEMBER_28_29.md` for exact coverage, source distinctions, image choices and preservation checks. Earlier lessons, history, voice settings and picture approvals remain compatible. Check CI and the deployed build marker for publication evidence.
 
 ## Earlier weekly content: 2026.11.22.1
 
@@ -64,11 +70,11 @@ See `docs/PARENT_CONFIRMATIONS.md` for the exact decisions and preservation cont
 
 ## Illustrations
 
-Native emoji and original CSS remain in use where they clearly represent a word. **32 words now have licensed SVG pictures**, stored with the app for offline use: 29 mappings from Mulberry Symbols, two from Material Design Icons and one from Game-icons.net. Body parts shows three original symbols together. The November 29 addition illustrates Stamp as a foot action; Shrug uses a native emoji. All earlier picture recipes and the seven reference mappings are preserved.
+Native emoji and original CSS remain in use where they clearly represent a word. **32 words now have licensed SVG pictures**, stored with the app for offline use: 29 mappings from Mulberry Symbols, two from Material Design Icons and one from Game-icons.net. Body parts shows three original symbols together. The November 29 addition illustrates Stamp as a foot action; Shrug uses a native emoji. The December 6 pack adds native candidates for Animals, Beaver and Flamingo and reuses Deer. All earlier picture recipes and the seven reference mappings are preserved.
 
 Open **Parent & Settings > Review illustrations** to preview each candidate, inspect its meaning and source, and approve or reject it on this device. A new picture appears in lessons after approval. The Approve button waits until every SVG component loads successfully. Approval is specific to the word and exact picture; previews and review decisions never award learning credit. Emoji artwork can vary by device.
 
-Seventeen words still have no exact selected picture: Customer, White oak, Milkweed, Trace, Queen, Pepperonis, Snowball, Shoulders, Stretch, Knees, Toes, Clumsy, Find, Fall apart, Put together, Fold and Twist. Their authored clues remain usable. Earth uses an explicit soil/ground image, not a globe. Letter, numeral and solid-colour cards remain intrinsic stimuli. No font files or school scans are bundled.
+Eighteen words still have no selected picture meeting the semantic and import requirements: Customer, White oak, Milkweed, Trace, Queen, Pepperonis, Snowball, Shoulders, Stretch, Knees, Toes, Clumsy, Find, Fall apart, Put together, Fold, Twist and Alligator. Their authored clues remain usable. Alligator does not borrow the crocodile emoji; the reviewed external candidates were incompatible with the existing SVG/provenance checks. Earth uses an explicit soil/ground image, not a globe. Letter, numeral and solid-colour cards remain intrinsic stimuli. No font files or school scans are bundled.
 
 See `docs/ILLUSTRATION_LIBRARIES.md` for accepted mappings, remaining gaps, source pins and authoring rules, and `THIRD_PARTY.md` for attribution and bundled licenses. Image files, notices and credits are included in the verified offline pack; lesson playback makes no third-party image requests. Image metadata exports contain local paths and provenance, not embedded image bytes.
 

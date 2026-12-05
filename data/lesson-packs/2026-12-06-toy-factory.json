@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-toy-factory-week-2026-11-30",
+  "contentVersion": "2026.12.06.1",
+  "words": [
+    [
+      "animals",
+      "Animals",
+      "động vật",
+      "Dogs and cats are living creatures. What are they?",
+      ["Plants", "Toys", "Clothes"],
+      "They can move around, eat and grow.",
+      "🐕🐈",
+      "toy-factory"
+    ],
+    [
+      "beaver",
+      "Beaver",
+      "con hải ly",
+      "Which animal has a broad, flat tail and builds dams with branches?",
+      ["Deer", "Flamingo", "Alligator"],
+      "It uses its strong teeth to cut wood.",
+      "🦫",
+      "toy-factory"
+    ],
+    [
+      "flamingo",
+      "Flamingo",
+      "chim hồng hạc",
+      "Which bird has long legs, a long neck and pink feathers?",
+      ["Duck", "Penguin", "Owl"],
+      "It often stands in shallow water.",
+      "🦩",
+      "toy-factory"
+    ],
+    [
+      "alligator",
+      "Alligator",
+      "cá sấu mõm rộng (alligator)",
+      "Which reptile has a wide, rounded snout and a long, strong tail?",
+      ["Deer", "Beaver", "Flamingo"],
+      "It swims in fresh water and has short legs and scaly skin.",
+      "",
+      "toy-factory"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "pk2-2606-t5-l11",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 11,
+      "name": "PK2_5 - Toy Factory_11",
+      "date": "2026-12-05",
+      "title": "Body Parts of Animals",
+      "song": "Hokey Pokey",
+      "core": ["head", "shoulders", "neck", "arms", "hands", "fingers", "foot", "feet", "legs", "knees", "toes"],
+      "key": ["animals", "deer", "beaver", "flamingo", "alligator", "body-parts", "walk", "run", "jump"],
+      "sourceQuestions": [
+        "What is this?",
+        "What are they?",
+        "Can you run?",
+        "How many ... do you have?",
+        "Show me your ...",
+        "Can you spell ...?"
+      ],
+      "sourceAnswers": [
+        "This is my ...",
+        "These/They are my ...",
+        "Yes, I can.",
+        "I have ... (2 shoulders)",
+        "These are my ... (legs)",
+        "(K-N-E-E-S)"
+      ],
+      "sourceNotes": "Practise all eleven Core Words and nine Key Words. Animals names the group; Deer, Beaver, Flamingo and Alligator name different animals. The open question prompts are kept as printed, with shoulders, legs and knees in the answer examples. Speaking, spelling and identifying animal body parts are parent-led and unscored.",
+      "reading": "Parent-led home reading: Toy Factory. Reread all chapters and review the robot's body parts. Help your child identify animal body parts and practise the newly learned body-part vocabulary. This summarizes the printed instruction; the original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRH94QhDCNWZLzHtMs5obgfDVPRO6Dyo30sa.webp",
+        "sha256": "5d35c9486121847768b606bd5747b9a1ff15727da169139dc25a846607adffb5",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedTitle": "Body Parts of Animals",
+        "printedCoreWords": "head; shoulders; neck; arms; hands | fingers; foot; feet; legs; knees; toes",
+        "printedKeyWords": "animals; deer; beaver; flamingo; alligator | body parts; walk; run; jump",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image, column by column from left to right and top to bottom. Preserve the complete printed class, plural body-part forms, all eleven Core and nine Key entries, These/They, 2 shoulders, legs and K-N-E-E-S. The open questions do not contain the body-part examples from their answers. Normalize display capitalization, spacing, line wrapping, ellipses and terminal punctuation only. Reuse Deer and all earlier body-part/action items with their established meanings. New animal clues are app-authored examples, not source quotations. Home reading is summarized from its fully visible instruction. All vocabulary is legible; original scans are not published."
+      }
+    },
+    {
+      "id": "pk2-2606-t5-l12",
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "",
+      "topicId": "toy-factory",
+      "theme": "5 - Toy Factory",
+      "lessonNumber": 12,
+      "name": "PK2_5 - Toy Factory_12",
+      "date": "2026-12-06",
+      "title": "Exploration: Make a Robot and Body Parts of Animals",
+      "song": "Hokey Pokey",
+      "core": ["head", "shoulders", "neck", "arms", "hands", "fingers", "foot", "feet", "legs", "knees", "toes"],
+      "key": ["robot", "toy-factory", "clumsy", "fall-apart", "put-together", "stamp", "fold", "stretch", "shrug", "twist", "animals", "deer", "beaver", "flamingo", "alligator", "body-parts", "touch", "walk", "run", "jump"],
+      "sourceQuestions": [
+        "What is this?",
+        "What are they?",
+        "Can you run?",
+        "How many ... do you have?",
+        "Show me your ...",
+        "Can you spell ...?"
+      ],
+      "sourceAnswers": [
+        "This is my ...",
+        "These/They are my ...",
+        "Yes, I can.",
+        "I have ... (2 shoulders)",
+        "These are my ... (legs)",
+        "(K-N-E-E-S)"
+      ],
+      "sourceNotes": "The source class cell is blank. Grouping this lesson with PK2_2606 is inferred from the accompanying Lesson 11 and the continuing Toy Factory sequence. Practise all eleven Core Words and twenty Key Words in the printed order. The question prompts stay open; shoulders, legs and knees appear in the answer examples. Speaking, spelling and identifying animal body parts are parent-led and unscored.",
+      "sourceWarnings": [
+        {
+          "code": "TOY-L12-CLASS-BLANK",
+          "scope": "source-class-metadata",
+          "blocksVocabulary": false,
+          "message": "The printed class cell is blank. PK2_2606 is a catalog grouping inferred from the accompanying Lesson 11 and the continuing Toy Factory sequence, not a transcribed class label. All thirty-one vocabulary targets are fully legible."
+        }
+      ],
+      "reading": "Parent-led home reading: Toy Factory. Reread all chapters and review vocabulary for the robot's body parts and animal body parts together. This summarizes the fully visible printed instruction; the original story is not bundled and discussion is unscored.",
+      "source": {
+        "filename": "2aOboRH94Qle5DvPES3TkxYyZID5gtZxGW7HSkKW.webp",
+        "sha256": "e000bcab28a69a61506137b8f7a9bad6e1f243aa3124a0c4d8361c35d0febbb7",
+        "printedClass": "",
+        "classAssignment": "Inferred PK2_2606 catalog grouping from the accompanying 5 December 2026 Lesson 11 sheet and the continuing Toy Factory sequence; the Lesson 12 class cell is blank.",
+        "printedTitle": "Exploration Make a robot and Body parts of animals",
+        "printedCoreWords": "head; shoulders; neck; arms; hands | fingers; foot; feet; legs; knees; toes",
+        "printedKeyWords": "robot; toy factory; clumsy; fall apart; put together; stamp; fold; stretch; shrug; twist | animals; deer; beaver; flamingo; alligator; body parts; touch; walk; run; jump",
+        "readingTitle": "Toy Factory",
+        "transcription": "Direct visual reading of the parent-supplied image, column by column from left to right and top to bottom. Keep printedClass empty and record catalog class grouping as an inference separately. Preserve eleven Core and twenty Key entries in their printed order, including Stretch before Shrug and Touch before Walk. The same distinct set happens to equal the union of Lessons 10 and 11, but this lesson is transcribed directly from its own sheet. Do not add earlier Raise, Bend, Fall down, Find or Frog. Normalize display capitalization, spacing, line wrapping, ellipses and terminal punctuation; the display title adds a colon after Exploration. Keep the open questions separate from the body-part answer examples. Home reading is fully visible, so no clipped-reading warning applies. All vocabulary is legible; original scans are not published."
+      }
+    }
+  ]
+}

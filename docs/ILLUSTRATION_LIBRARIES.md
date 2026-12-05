@@ -2,11 +2,19 @@
 
 The parent requested external libraries for words that native emoji do not represent clearly, using `LonguniBIM/voca-flyers` as a reference. The reference was inspected at `c55b9332c82fa64a77455713b5d842758b323fcf`, including its explicit mapping, download/validation script, manifest, attribution and local review workflow. That repository remains read-only.
 
+## December 6 additions
+
+`data/lesson-packs/2026-12-06-toy-factory.json` adds native reviewable candidates for **Animals** (`🐕🐈`, two complete animals matching the clue), **Beaver** (`🦫`) and **Flamingo** (`🦩`). **Deer** reuses its existing `🦌` record and approval identity. No new SVG library or font is bundled.
+
+**Alligator** remains without a picture. Unicode's `🐊` is named Crocodile, and the existing pinned libraries have no exact alligator-animal asset. Three additional Openclipart candidates (299200, 351553 and 23282) were downloaded and visually inspected. Their original documents contain a forbidden DOCTYPE or unsupported metadata/RDF elements; their non-Git provenance and CC0 license also fall outside the existing importer contract. They are not bundled, and the validator is unchanged. See `TOY_FACTORY_DECEMBER_5_6.md` for sources and the authored clue's animal reference.
+
+There remain **32 external mappings using 32 distinct SVG files**, with **18 missing picture mappings**. All 276 prior records and their approval identities are preserved. Native glyphs vary by device and start as `needs-review`; missing pictures retain the authored clue and Listen.
+
 ## November 29 additions
 
 `data/lesson-packs/2026-11-29-toy-factory.json` adds one unchanged Mulberry SVG for **Stamp** (`stamp_,_to.svg`): the foot moves downward, matching the body-action meaning. **Shrug** uses the native `🤷` cue. Both start as `needs-review`; the SVG uses the existing source pin and license notice. Earlier image records and approval identities remain unchanged.
 
-There are now **32 external mappings using 32 distinct SVG files**. **Fall apart, Put together, Fold and Twist** remain without exact selected images: the inspected symbols depicted deliberate breaking, joining groups/objects, folded clothing or a change in walking direction, rather than the robot/body actions used in these questions. Together with the previous thirteen gaps, **17 words** remain answerable through clues without a picture. See `TOY_FACTORY_NOVEMBER_28_29.md` for source coverage and contextual sense choices.
+That release reached **32 external mappings using 32 distinct SVG files**. **Fall apart, Put together, Fold and Twist** remained without exact selected images: the inspected symbols depicted deliberate breaking, joining groups/objects, folded clothing or a change in walking direction, rather than the robot/body actions used in these questions. Together with the previous thirteen gaps, **17 words** remained answerable through clues without a picture. See `TOY_FACTORY_NOVEMBER_28_29.md` for source coverage and contextual sense choices.
 
 ## November 22 additions
 
