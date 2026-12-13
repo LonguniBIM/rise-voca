@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-all-about-me-week-2026-12-07",
+  "contentVersion": "2026.12.13.1",
+  "topics": [
+    {
+      "id": "all-about-me",
+      "name": "6 - All About Me"
+    }
+  ],
+  "words": [
+    [
+      "eyes",
+      "Eyes",
+      "đôi mắt",
+      "What do you use to see?",
+      [
+        "Nose",
+        "Mouth",
+        "Ears"
+      ],
+      "You see with your eyes.",
+      "👀",
+      "all-about-me"
+    ],
+    [
+      "nose",
+      "Nose",
+      "mũi",
+      "What do you use to smell a flower?",
+      [
+        "Eyes",
+        "Mouth",
+        "Hair"
+      ],
+      "You smell with your nose.",
+      "👃",
+      "all-about-me"
+    ],
+    [
+      "mouth",
+      "Mouth",
+      "miệng",
+      "What do you use to talk and eat?",
+      [
+        "Nose",
+        "Ears",
+        "Hair"
+      ],
+      "You talk with your mouth.",
+      "👄",
+      "all-about-me"
+    ],
+    [
+      "left",
+      "Left",
+      "bên trái",
+      "Which direction is opposite to right?",
+      [
+        "Up",
+        "Down",
+        "Right"
+      ],
+      "Left and right are opposite directions.",
+      "⬅️",
+      "all-about-me"
+    ],
+    [
+      "right",
+      "Right",
+      "bên phải",
+      "Which direction is opposite to left?",
+      [
+        "Up",
+        "Down",
+        "Left"
+      ],
+      "Right and left are opposite directions.",
+      "➡️",
+      "all-about-me"
+    ],
+    [
+      "smell",
+      "Smell",
+      "ngửi",
+      "What do you do with your nose when you notice a flower's scent?",
+      [
+        "Jump",
+        "Run",
+        "Talk"
+      ],
+      "You smell with your nose.",
+      "👃",
+      "all-about-me"
+    ],
+    [
+      "talk",
+      "Talk",
+      "nói chuyện",
+      "What do you do when you speak to a friend?",
+      [
+        "Sleep",
+        "Jump",
+        "Smell"
+      ],
+      "You talk using words.",
+      "🗣️",
+      "all-about-me"
+    ],
+    [
+      "ears",
+      "Ears",
+      "đôi tai",
+      "What do you use to hear music?",
+      [
+        "Eyes",
+        "Nose",
+        "Mouth"
+      ],
+      "You hear with your ears.",
+      "👂",
+      "all-about-me"
+    ],
+    [
+      "face",
+      "Face",
+      "khuôn mặt",
+      "What is the front part of your head with your eyes, nose and mouth?",
+      [
+        "Hands",
+        "Feet",
+        "Arms"
+      ],
+      "Your face has your eyes, nose and mouth.",
+      "🙂",
+      "all-about-me"
+    ],
+    [
+      "hair",
+      "Hair",
+      "tóc",
+      "What grows on top of your head?",
+      [
+        "Ears",
+        "Nose",
+        "Feet"
+      ],
+      "Hair grows on your head.",
+      "💇",
+      "all-about-me"
+    ],
+    [
+      "big",
+      "Big",
+      "to, lớn",
+      "Which word describes an elephant compared with a mouse?",
+      [
+        "Small",
+        "Short",
+        "Little"
+      ],
+      "An elephant is big.",
+      "🐘",
+      "all-about-me"
+    ],
+    [
+      "small",
+      "Small",
+      "nhỏ, bé",
+      "Which word describes a mouse compared with an elephant?",
+      [
+        "Big",
+        "Long",
+        "Tall"
+      ],
+      "A mouse is small.",
+      "🐭",
+      "all-about-me"
+    ],
+    [
+      "long",
+      "Long",
+      "dài",
+      "Which word describes hair that reaches your back?",
+      [
+        "Short",
+        "Small",
+        "Big"
+      ],
+      "Long hair reaches far down.",
+      "👩‍🦰",
+      "all-about-me"
+    ],
+    [
+      "short",
+      "Short",
+      "ngắn",
+      "Which word describes hair cut close to your head?",
+      [
+        "Long",
+        "Big",
+        "Tall"
+      ],
+      "Short hair does not reach far down.",
+      "👦",
+      "all-about-me"
+    ],
+    [
+      "comb",
+      "Comb",
+      "chải tóc; cái lược",
+      "What do you use to tidy your hair?",
+      [
+        "Spoon",
+        "Cup",
+        "Shoe"
+      ],
+      "You use a comb to tidy your hair.",
+      "",
+      "all-about-me"
+    ]
+  ],
+  "lessons": [
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l1",
+      "lessonNumber": 1,
+      "name": "PK2_6 - All About Me_1",
+      "date": "2026-12-12",
+      "title": "Eyes, Nose and Mouth",
+      "core": [
+        "eyes",
+        "nose",
+        "mouth"
+      ],
+      "key": [
+        "left",
+        "right",
+        "smell",
+        "talk"
+      ],
+      "sourceQuestions": [
+        "How many (nose/mouth/eyes) do you have?",
+        "Where is your nose/mouth?",
+        "Where are your eyes?"
+      ],
+      "sourceAnswers": [
+        "I have one nose/mouth.",
+        "I have two eyes, the left eye and the right eye.",
+        "This is my nose/mouth.",
+        "These are my eyes."
+      ],
+      "reading": "All About Me: Millie shows her portrait and introduces the parts of her face. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "Eyes, Nose and Mouth",
+        "printedClass": "RISE DBP_PK2_2606",
+        "readingTitle": "All About Me",
+        "transcription": "Parent-supplied image dated 12/12/2026. Preserve seven targets and original question and answer patterns."
+      }
+    },
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l2",
+      "lessonNumber": 2,
+      "name": "PK2_6 - All About Me_2",
+      "date": "2026-12-13",
+      "title": "Ears, Face and Hair",
+      "core": [
+        "ears",
+        "face",
+        "hair"
+      ],
+      "key": [
+        "big",
+        "small",
+        "long",
+        "short",
+        "comb"
+      ],
+      "sourceQuestions": [
+        "What are these? (ears)",
+        "What is this? (face)",
+        "Where is your face/hair?",
+        "Where are your ears?"
+      ],
+      "sourceAnswers": [
+        "These are my ears.",
+        "This is my face.",
+        "This is my hair I have black hair.",
+        "These are my ears."
+      ],
+      "reading": "All About Me: Bailey the cat shows his portrait and introduces the parts of his face. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "Ears, Face and Hair",
+        "printedClass": "RISE DBP_PK2_2606",
+        "readingTitle": "All About Me",
+        "transcription": "Parent-supplied image dated 13/12/2026. Preserve eight targets and source answer wording, including the ungrammatical hair sentence."
+      }
+    }
+  ]
+}
