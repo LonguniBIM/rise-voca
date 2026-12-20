@@ -133,6 +133,24 @@ DECEMBER_LESSONS = [
                     '(2 shoulders)', '(K-N-E-E-S)'],
      'yes_count': 1, 'animals_index': 21},
 ]
+# Independent target lists from the three December Theme 6 lesson sheets.
+THEME6_CORE = [('eyes', 'Eyes'), ('nose', 'Nose'), ('mouth', 'Mouth')]
+THEME6_KEY = [('left', 'Left'), ('right', 'Right'), ('smell', 'Smell'), ('talk', 'Talk')]
+THEME6_CORE2 = [('ears', 'Ears'), ('face', 'Face'), ('hair', 'Hair')]
+THEME6_KEY2 = [('big', 'Big'), ('small', 'Small'), ('long', 'Long'), ('short', 'Short'), ('comb', 'Comb')]
+THEME6_LESSONS = [
+    {'id': 'pk2-2606-t6-l1', 'number': 1, 'count': 7, 'core': THEME6_CORE, 'key': THEME6_KEY,
+     'references': ['12/12/2026', 'Eyes, Nose and Mouth', 'I have two eyes, the left eye and the right eye.']},
+    {'id': 'pk2-2606-t6-l2', 'number': 2, 'count': 8, 'core': THEME6_CORE2, 'key': THEME6_KEY2,
+     'references': ['13/12/2026', 'Ears, Face and Hair', 'These are my ears.']},
+    {'id': 'pk2-2606-t6-l3', 'number': 3, 'count': 15, 'core': THEME6_CORE + THEME6_CORE2,
+     'key': THEME6_KEY + THEME6_KEY2,
+     'references': ['19/12/2026', 'Exploration: Eyes, Nose, Mouth, Ears, Face and Hair', 'This is my face.']},
+]
+for lesson in THEME6_LESSONS:
+    lesson.update(name=f"PK2_6 - All About Me_{lesson['number']}", topic_id='all-about-me',
+                  printed_class='RISE DBP_PK2_2606', screenshot_prefix='theme6')
+
 INSTALL_STATES = """(() => {
   window.__illustrationInstallStates = [];
   const register = navigator.serviceWorker.register.bind(navigator.serviceWorker);
@@ -357,7 +375,7 @@ def run(report):
                             for q in current['questions']] == [
                                 (item, word, roles) for item, word, roles in expected_targets]
                     assert all(q['question']['lessonIds'] == [lesson['id']]
-                               and q['question']['topicId'] == 'toy-factory'
+                               and q['question']['topicId'] == lesson.get('topic_id', 'toy-factory')
                                and q['attempts'] == [] and q['firstCorrect'] is None
                                for q in current['questions'])
                 return current
@@ -413,12 +431,19 @@ def run(report):
                         ok(f'all {len(pictures)} SVG previews decode, expose credits and create no learning history')
 
                         nav(page, 'My lessons')
-                        catalog_weeks = json.loads((ROOT / 'dist/data/weeks/index.json').read_text())
-                        newest_first = sorted(catalog_weeks, key=lambda week: week['start'], reverse=True)
-                        expect(page.locator('.week-heading')).to_have_count(len(newest_first))
-                        for index, week in enumerate(newest_first):
-                            expect(page.locator('.week-heading').nth(index)).to_contain_text(week['label'])
-                            expect(page.locator('#week-filter option').nth(index + 1)).to_have_attribute('value', week['id'])
+                        weeks = sorted(json.loads((ROOT / 'dist/data/weeks/index.json').read_text()),
+                                       key=lambda week: week['start'], reverse=True)
+                        expect(page.locator('.week-heading')).to_have_count(len(weeks))
+                        for i, week in enumerate(weeks):
+                            expect(page.locator('.week-heading').nth(i)).to_contain_text(week['label'])
+                        assert page.locator('#week-filter option').evaluate_all(
+                            '(options) => options.map(option => option.value)') == [
+                                'all', *[week['id'] for week in weeks]]
+                        for week_id, ids in [('week-2026-12-07', [l['id'] for l in THEME6_LESSONS[:2]]),
+                                             ('week-2026-12-14', [THEME6_LESSONS[2]['id']])]:
+                            assert [i for i in next(w for w in weeks if w['id'] == week_id)['lessonIds']
+                                    if i.startswith('pk2-2606-t6-')] == ids
+                        ok('all weekly headings and filters are newest-first, including both Theme 6 weeks')
                         expect(page.locator('#toast')).to_be_hidden(timeout=10000)
                         for lesson in NOVEMBER_LESSONS:
                             previous = {s['id']: s['questions'] for s in state(page)['sessions']}
@@ -563,6 +588,30 @@ def run(report):
                                        if s['id'] in previous)
                         ok('December 5/6 lessons keep 20/31 targets, native previews, literal source/class metadata and independent scoring/resume')
 
+                        for lesson in THEME6_LESSONS:
+                            previous = {s['id']: s['questions'] for s in state(page)['sessions']}
+                            current = play(page, lesson)
+                            for width, height in [(390, 844), (768, 1024)]:
+                                page.set_viewport_size({'width': width, 'height': height})
+                                no_overflow(page, (lesson['id'], width))
+                                expect(page.locator('.answer')).to_have_count(4)
+                            page.set_viewport_size({'width': 390, 'height': 844})
+                            correct = current['questions'][0]['question']['correctOptionId']
+                            page.locator('[data-option-id=' + json.dumps(correct) + ']').click()
+                            scored = saved(page, lambda s: session(s, lesson)['questions'][0]['firstCorrect'] is not None,
+                                           'separate Theme 6 result')
+                            current = session(scored, lesson)
+                            expect(page.locator('.feedback.success')).to_be_visible()
+                            pause(page)
+                            resume(page, lesson)
+                            resumed = saved(page, lambda s: not session(s, lesson)['paused'], 'Theme 6 resume')
+                            assert session(resumed, lesson)['id'] == current['id']
+                            assert session(resumed, lesson)['questions'] == current['questions']
+                            pause(page)
+                            assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
+                                       if s['id'] in previous)
+                        ok('Theme 6 lessons retain 7/8/15 targets, source text, independent scoring and resume')
+
                         play(page, LESSONS[0])
                         current = session(state(page), LESSONS[0])
                         jump_index = next(i for i, q in enumerate(current['questions'])
@@ -653,6 +702,11 @@ def run(report):
                             expect(page.locator('.feedback.success')).to_be_visible()
                             expect(page.locator('.answer:enabled')).to_have_count(0)
                             pause(page)
+                        nav(page, 'My lessons')
+                        resume(page, THEME6_LESSONS[2])
+                        assert session(state(page), THEME6_LESSONS[2])['questions'] == session(before_close, THEME6_LESSONS[2])['questions']
+                        pause(page)
+                        ok('Theme 6 exploration can resume offline without losing its saved answers')
                         ok('browser close and offline reopen retain SVG decisions, decoded pictures and first-correct history')
                         context.close()
 
