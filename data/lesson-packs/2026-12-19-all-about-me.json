@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-all-about-me-week-2026-12-14",
+  "contentVersion": "2026.12.19.1",
+  "words": [],
+  "lessons": [
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l3",
+      "lessonNumber": 3,
+      "name": "PK2_6 - All About Me_3",
+      "date": "2026-12-19",
+      "title": "Exploration: Eyes, Nose, Mouth, Ears, Face and Hair",
+      "core": [
+        "eyes",
+        "nose",
+        "mouth",
+        "ears",
+        "face",
+        "hair"
+      ],
+      "key": [
+        "left",
+        "right",
+        "smell",
+        "talk",
+        "big",
+        "small",
+        "long",
+        "short",
+        "comb"
+      ],
+      "sourceQuestions": [
+        "How many (nose/mouth/eyes) do you have?",
+        "Where is your nose/mouth?",
+        "Where are your eyes?",
+        "What are these? (ears)",
+        "What is this? (face)",
+        "Where is your face/hair?",
+        "Where are your ears?"
+      ],
+      "sourceAnswers": [
+        "I have one nose/mouth.",
+        "I have two eyes, the left eye and the right eye.",
+        "This is my nose/mouth.",
+        "These are my eyes.",
+        "These are my ears.",
+        "This is my face.",
+        "This is my hair I have black hair.",
+        "These are my ears."
+      ],
+      "reading": "All About Me: Millie the cow and Bailey the cat show their portraits and introduce the parts of their faces. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "Exploration: Eyes, Nose, Mouth, Ears, Face and Hair",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedCoreWords": "eyes; nose; mouth; ears; face; hair",
+        "printedKeyWords": "left; right; smell; talk | big; small; long; short; comb",
+        "readingTitle": "All About Me",
+        "transcription": "Two parent-supplied images dated 19/12/2026 show the same lesson. Transcribed once. Preserve all printed vocabulary and speaking patterns; normalize spacing and quotation marks only. Original scans are not published."
+      },
+      "sourceNotes": "Both supplied images show the same lesson. All 15 printed targets reuse existing item IDs. Speaking and reading are parent-led and unscored."
+    }
+  ]
+}
