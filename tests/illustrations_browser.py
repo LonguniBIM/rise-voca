@@ -413,8 +413,12 @@ def run(report):
                         ok(f'all {len(pictures)} SVG previews decode, expose credits and create no learning history')
 
                         nav(page, 'My lessons')
-                        expect(page.locator('.week-heading').first).to_contain_text('2026-11-30 to 2026-12-06')
-                        expect(page.locator('#week-filter option').nth(1)).to_have_attribute('value', 'week-2026-11-30')
+                        catalog_weeks = json.loads((ROOT / 'dist/data/weeks/index.json').read_text())
+                        newest_first = sorted(catalog_weeks, key=lambda week: week['start'], reverse=True)
+                        expect(page.locator('.week-heading')).to_have_count(len(newest_first))
+                        for index, week in enumerate(newest_first):
+                            expect(page.locator('.week-heading').nth(index)).to_contain_text(week['label'])
+                            expect(page.locator('#week-filter option').nth(index + 1)).to_have_attribute('value', week['id'])
                         expect(page.locator('#toast')).to_be_hidden(timeout=10000)
                         for lesson in NOVEMBER_LESSONS:
                             previous = {s['id']: s['questions'] for s in state(page)['sessions']}
