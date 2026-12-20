@@ -265,8 +265,7 @@
         "sha256": "d1052d41623b5cb3f18157682a124195512f7bd917b0c0c13bdf985fa142b122",
         "printedCoreWords": "eyes; nose; mouth",
         "printedKeyWords": "left; right; smell; talk"
-      },
-      "studyUnit": 6
+      }
     },
     {
       "classId": "PK2_2606",
@@ -314,8 +313,7 @@
         "sha256": "beae16471aaf38d2e881e10ea1ee7c99044e219157a8b1c0b44b060d40c17d65",
         "printedCoreWords": "ears; face; hair",
         "printedKeyWords": "big; small; long; short; comb"
-      },
-      "studyUnit": 7
+      }
     }
   ]
 }

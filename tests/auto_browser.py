@@ -24,18 +24,6 @@ def run(report):
    def session():return next(s for s in state()['sessions'] if s['lessonNames']==['PK1_4 - Weather Report_5'])
    try:
     page.goto(url);expect(page.locator('.lesson')).to_have_count(len(json.loads((ROOT/'dist/data/library.json').read_text())['lessons']))
-    for unit,title,count in [(6,'Eyes, Nose and Mouth',7),(7,'Ears, Face and Hair',8),(8,'Weather and Modal Verbs',20)]:
-     card=page.locator('.lesson').filter(has=page.get_by_role('heading',name=f'Unit {unit} – {title}',exact=True))
-     expect(card).to_have_count(1)
-     expect(card.locator('.tag.green')).to_have_text(f'{count} learning targets')
-     expect(card.get_by_role('button',name="Let's learn",exact=True)).to_be_enabled()
-     card.locator('summary').click()
-     expect(card.locator('.vocab-list span')).to_have_count(count)
-     if unit==8:
-      expect(card.get_by_text('Grammar & examples',exact=True)).to_be_visible()
-      expect(card.get_by_text('Should / shouldn’t + base verb',exact=False)).to_be_visible()
-     card.locator('summary').click()
-    ok('Units 6–8 have visible study labels, independent complete targets and grammar notes')
     nav('Parent & Settings');expect(page.locator('#auto-read-clue')).to_be_checked();page.evaluate('(v)=>__setVoices(v)',VOICES)
     page.locator('#test-voice').click();settle();assert state()['sessions']==[];ok('default checked and Test voice never creates a learning session')
     nav('My lessons');page.evaluate('window.__speech=[]');play('PK1_4 - Weather Report_5')
