@@ -18,48 +18,6 @@
       "all-about-me"
     ],
     [
-      "boy",
-      "Boy",
-      "bé trai",
-      "Which word means a male child?",
-      [
-        "Girl",
-        "Woman",
-        "Man"
-      ],
-      "A boy is a child.",
-      "👦",
-      "all-about-me"
-    ],
-    [
-      "girl",
-      "Girl",
-      "bé gái",
-      "Which word means a female child?",
-      [
-        "Boy",
-        "Man",
-        "Father"
-      ],
-      "A girl is a child.",
-      "👧",
-      "all-about-me"
-    ],
-    [
-      "cat",
-      "Cat",
-      "con mèo",
-      "Which animal says meow?",
-      [
-        "Cow",
-        "Dog",
-        "Pig"
-      ],
-      "A cat says meow.",
-      "🐱",
-      "all-about-me"
-    ],
-    [
       "see",
       "See",
       "nhìn, thấy",
@@ -102,34 +60,6 @@
       "all-about-me"
     ],
     [
-      "dog",
-      "Dog",
-      "con chó",
-      "Which animal says woof?",
-      [
-        "Cat",
-        "Cow",
-        "Pig"
-      ],
-      "A dog says woof.",
-      "🐶",
-      "all-about-me"
-    ],
-    [
-      "telephone",
-      "Telephone",
-      "điện thoại",
-      "Which object can you use to call someone?",
-      [
-        "Apple",
-        "Table",
-        "Flower"
-      ],
-      "You can talk on a telephone.",
-      "☎️",
-      "all-about-me"
-    ],
-    [
       "spider",
       "Spider",
       "con nhện",
@@ -155,20 +85,6 @@
       ],
       "A bee makes honey.",
       "🐝",
-      "all-about-me"
-    ],
-    [
-      "pig",
-      "Pig",
-      "con heo",
-      "Which farm animal says oink?",
-      [
-        "Cow",
-        "Rabbit",
-        "Cat"
-      ],
-      "A pig says oink.",
-      "🐷",
       "all-about-me"
     ],
     [
