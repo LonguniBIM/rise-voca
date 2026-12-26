@@ -133,11 +133,18 @@ DECEMBER_LESSONS = [
                     '(2 shoulders)', '(K-N-E-E-S)'],
      'yes_count': 1, 'animals_index': 21},
 ]
-# Independent target lists from the three December Theme 6 lesson sheets.
+# Independent target lists from the six December Theme 6 lesson sheets.
 THEME6_CORE = [('eyes', 'Eyes'), ('nose', 'Nose'), ('mouth', 'Mouth')]
 THEME6_KEY = [('left', 'Left'), ('right', 'Right'), ('smell', 'Smell'), ('talk', 'Talk')]
 THEME6_CORE2 = [('ears', 'Ears'), ('face', 'Face'), ('hair', 'Hair')]
 THEME6_KEY2 = [('big', 'Big'), ('small', 'Small'), ('long', 'Long'), ('short', 'Short'), ('comb', 'Comb')]
+THEME6_CORE4 = THEME6_CORE + THEME6_CORE2
+THEME6_KEY4 = [('photo', 'Photo'), ('boy', 'Boy'), ('girl', 'Girl'),
+               ('rabbit', 'Rabbit'), ('cat', 'Cat'), ('cow', 'Cow')]
+THEME6_CORE5 = [('see', 'See'), ('talk-eat', 'Talk/Eat'), ('smell', 'Smell'), ('hear', 'Hear')]
+THEME6_KEY5 = [('dog', 'Dog'), ('telephone', 'Telephone'), ('apple', 'Apple'), ('dark', 'Dark'),
+               ('boy', 'Boy'), ('girl', 'Girl'), ('flower', 'Flower'), ('bee', 'Bee'),
+               ('spider', 'Spider'), ('pig', 'Pig'), ('table', 'Table'), ('hamburger', 'Hamburger')]
 THEME6_LESSONS = [
     {'id': 'pk2-2606-t6-l1', 'number': 1, 'count': 7, 'core': THEME6_CORE, 'key': THEME6_KEY,
      'references': ['12/12/2026', 'Eyes, Nose and Mouth', 'I have two eyes, the left eye and the right eye.']},
@@ -146,6 +153,17 @@ THEME6_LESSONS = [
     {'id': 'pk2-2606-t6-l3', 'number': 3, 'count': 15, 'core': THEME6_CORE + THEME6_CORE2,
      'key': THEME6_KEY + THEME6_KEY2,
      'references': ['19/12/2026', 'Exploration: Eyes, Nose, Mouth, Ears, Face and Hair', 'This is my face.']},
+    {'id': 'pk2-2606-t6-l4', 'number': 4, 'count': 12, 'core': THEME6_CORE4, 'key': THEME6_KEY4,
+     'references': ['20/12/2026', 'Eyes, Nose, Mouth, Ears, Face and Hair', 'These are my ears/eyes.']},
+    {'id': 'pk2-2606-t6-l5', 'number': 5, 'count': 16, 'core': THEME6_CORE5, 'key': THEME6_KEY5,
+     'references': ['26/12/2026', 'See, Talk/Eat, Smell and Hear', 'My eyes can see.']},
+    {'id': 'pk2-2606-t6-l6', 'number': 6, 'count': 26, 'core': THEME6_CORE4 + THEME6_CORE5,
+     'key': THEME6_KEY4 + [('dog', 'Dog'), ('telephone', 'Telephone'), ('apple', 'Apple'),
+                            ('dark', 'Dark'), ('flower', 'Flower'), ('bee', 'Bee'),
+                            ('spider', 'Spider'), ('pig', 'Pig'), ('table', 'Table'),
+                            ('hamburger', 'Hamburger')],
+     'references': ['27/12/2026', 'Exploration: Eyes, Nose, Mouth, Ears, Face, Hair, See, Talk/Eat, Smell, and Hear',
+                    'My mouth can talk/eat.']},
 ]
 for lesson in THEME6_LESSONS:
     lesson.update(name=f"PK2_6 - All About Me_{lesson['number']}", topic_id='all-about-me',
@@ -440,10 +458,11 @@ def run(report):
                             '(options) => options.map(option => option.value)') == [
                                 'all', *[week['id'] for week in weeks]]
                         for week_id, ids in [('week-2026-12-07', [l['id'] for l in THEME6_LESSONS[:2]]),
-                                             ('week-2026-12-14', [THEME6_LESSONS[2]['id']])]:
+                                             ('week-2026-12-14', ['pk2-2606-t6-l3', 'pk2-2606-t6-l4']),
+                                             ('week-2026-12-21', ['pk2-2606-t6-l5', 'pk2-2606-t6-l6'])]:
                             assert [i for i in next(w for w in weeks if w['id'] == week_id)['lessonIds']
                                     if i.startswith('pk2-2606-t6-')] == ids
-                        ok('all weekly headings and filters are newest-first, including both Theme 6 weeks')
+                        ok('all weekly headings and filters are newest-first, including all three Theme 6 weeks')
                         expect(page.locator('#toast')).to_be_hidden(timeout=10000)
                         for lesson in NOVEMBER_LESSONS:
                             previous = {s['id']: s['questions'] for s in state(page)['sessions']}
@@ -610,7 +629,7 @@ def run(report):
                             pause(page)
                             assert all(s['questions'] == previous[s['id']] for s in state(page)['sessions']
                                        if s['id'] in previous)
-                        ok('Theme 6 lessons retain 7/8/15 targets, source text, independent scoring and resume')
+                        ok('Theme 6 lessons retain 7/8/15/12/16/26 targets, source text, independent scoring and resume')
 
                         play(page, LESSONS[0])
                         current = session(state(page), LESSONS[0])
@@ -703,10 +722,13 @@ def run(report):
                             expect(page.locator('.answer:enabled')).to_have_count(0)
                             pause(page)
                         nav(page, 'My lessons')
-                        resume(page, THEME6_LESSONS[2])
-                        assert session(state(page), THEME6_LESSONS[2])['questions'] == session(before_close, THEME6_LESSONS[2])['questions']
-                        pause(page)
-                        ok('Theme 6 exploration can resume offline without losing its saved answers')
+                        for lesson in THEME6_LESSONS:
+                            resume(page, lesson)
+                            assert session(state(page), lesson)['questions'] == session(before_close, lesson)['questions']
+                            expect(page.locator('.feedback.success')).to_be_visible()
+                            expect(page.locator('.answer:enabled')).to_have_count(0)
+                            pause(page)
+                        ok('all six Theme 6 lessons can resume offline without losing their saved answers')
                         ok('browser close and offline reopen retain SVG decisions, decoded pictures and first-correct history')
                         context.close()
 
