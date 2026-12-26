@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "id": "pk2-2606-all-about-me-lesson-4-6",
+  "contentVersion": "2026.12.27.1",
+  "words": [
+    [
+      "photo",
+      "Photo",
+      "bức ảnh",
+      "Which word means a picture taken with a camera?",
+      [
+        "Window",
+        "Mirror",
+        "Door"
+      ],
+      "A photo is a picture.",
+      "📷",
+      "all-about-me"
+    ],
+    [
+      "boy",
+      "Boy",
+      "bé trai",
+      "Which word means a male child?",
+      [
+        "Girl",
+        "Woman",
+        "Man"
+      ],
+      "A boy is a child.",
+      "👦",
+      "all-about-me"
+    ],
+    [
+      "girl",
+      "Girl",
+      "bé gái",
+      "Which word means a female child?",
+      [
+        "Boy",
+        "Man",
+        "Father"
+      ],
+      "A girl is a child.",
+      "👧",
+      "all-about-me"
+    ],
+    [
+      "cat",
+      "Cat",
+      "con mèo",
+      "Which animal says meow?",
+      [
+        "Cow",
+        "Dog",
+        "Pig"
+      ],
+      "A cat says meow.",
+      "🐱",
+      "all-about-me"
+    ],
+    [
+      "see",
+      "See",
+      "nhìn, thấy",
+      "What do you do with your eyes?",
+      [
+        "Hear",
+        "Smell",
+        "Eat"
+      ],
+      "My eyes can see.",
+      "👀",
+      "all-about-me"
+    ],
+    [
+      "talk-eat",
+      "Talk/Eat",
+      "nói chuyện / ăn",
+      "What can you do with your mouth?",
+      [
+        "See",
+        "Hear",
+        "Smell"
+      ],
+      "My mouth can talk and eat.",
+      "👄",
+      "all-about-me"
+    ],
+    [
+      "hear",
+      "Hear",
+      "nghe",
+      "What can your ears do?",
+      [
+        "See",
+        "Smell",
+        "Eat"
+      ],
+      "My ears can hear.",
+      "👂",
+      "all-about-me"
+    ],
+    [
+      "dog",
+      "Dog",
+      "con chó",
+      "Which animal says woof?",
+      [
+        "Cat",
+        "Cow",
+        "Pig"
+      ],
+      "A dog says woof.",
+      "🐶",
+      "all-about-me"
+    ],
+    [
+      "telephone",
+      "Telephone",
+      "điện thoại",
+      "Which object can you use to call someone?",
+      [
+        "Apple",
+        "Table",
+        "Flower"
+      ],
+      "You can talk on a telephone.",
+      "☎️",
+      "all-about-me"
+    ],
+    [
+      "spider",
+      "Spider",
+      "con nhện",
+      "Which small animal has eight legs?",
+      [
+        "Bee",
+        "Cat",
+        "Dog"
+      ],
+      "A spider has eight legs.",
+      "🕷️",
+      "all-about-me"
+    ],
+    [
+      "bee",
+      "Bee",
+      "con ong",
+      "Which insect makes honey?",
+      [
+        "Spider",
+        "Pig",
+        "Rabbit"
+      ],
+      "A bee makes honey.",
+      "🐝",
+      "all-about-me"
+    ],
+    [
+      "pig",
+      "Pig",
+      "con heo",
+      "Which farm animal says oink?",
+      [
+        "Cow",
+        "Rabbit",
+        "Cat"
+      ],
+      "A pig says oink.",
+      "🐷",
+      "all-about-me"
+    ],
+    [
+      "table",
+      "Table",
+      "cái bàn",
+      "Which furniture has a flat top and legs?",
+      [
+        "Telephone",
+        "Apple",
+        "Flower"
+      ],
+      "A table can hold things.",
+      "",
+      "all-about-me"
+    ],
+    [
+      "hamburger",
+      "Hamburger",
+      "bánh hamburger",
+      "Which food is a bun with a filling inside?",
+      [
+        "Apple",
+        "Flower",
+        "Table"
+      ],
+      "A hamburger has a bun and a filling.",
+      "🍔",
+      "all-about-me"
+    ]
+  ],
+  "lessons": [
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l4",
+      "lessonNumber": 4,
+      "name": "PK2_6 - All About Me_4",
+      "date": "2026-12-20",
+      "title": "Eyes, Nose, Mouth, Ears, Face and Hair",
+      "core": [
+        "eyes",
+        "nose",
+        "mouth",
+        "ears",
+        "face",
+        "hair"
+      ],
+      "key": [
+        "photo",
+        "boy",
+        "girl",
+        "rabbit",
+        "cat",
+        "cow"
+      ],
+      "sourceQuestions": [
+        "What are these?",
+        "What's this?",
+        "Where is your face/nose/mouth/hair?",
+        "Where are your eyes/ears?"
+      ],
+      "sourceAnswers": [
+        "These are my ears/eyes.",
+        "This is my face/mouse/nose.",
+        "I have one/two...",
+        "Touch my..."
+      ],
+      "reading": "All About Me: Millie the cow and Bailey the cat want to change their appearance with help, including face parts and hairstyles. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "Eyes, Nose, Mouth, Ears, Face and Hair",
+        "printedClass": "Not visible in source image",
+        "printedCoreWords": "eyes; nose; mouth; ears; face; hair",
+        "printedKeyWords": "photo; boy; girl; rabbit; cat; cow",
+        "readingTitle": "All About Me",
+        "filename": "2aOboRKkUay2NJfjEfhP6Mf5ZpPRinIQutKtPX6W.webp",
+        "transcription": "Parent-supplied image dated 20/12/2026. The class value is blank; PK2_2606 follows adjacent lessons. Keep source wording 'mouse' in answer despite apparent typo."
+      }
+    },
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l5",
+      "lessonNumber": 5,
+      "name": "PK2_6 - All About Me_5",
+      "date": "2026-12-26",
+      "title": "See, Talk/Eat, Smell and Hear",
+      "core": [
+        "see",
+        "talk-eat",
+        "smell",
+        "hear"
+      ],
+      "key": [
+        "dog",
+        "telephone",
+        "apple",
+        "dark",
+        "boy",
+        "girl",
+        "flower",
+        "bee",
+        "spider",
+        "pig",
+        "table",
+        "hamburger"
+      ],
+      "sourceQuestions": [
+        "What can eyes/ears/nose/mouth do?"
+      ],
+      "sourceAnswers": [
+        "My eyes can see.",
+        "My ears can hear.",
+        "My nose can smell.",
+        "My mouth can talk/eat."
+      ],
+      "reading": "All About Me: Bailey the cat introduces the functions of different face parts. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "See, Talk/Eat, Smell and Hear",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedCoreWords": "see; talk/eat; smell; hear",
+        "printedKeyWords": "dog; telephone; apple; dark; boy; girl; flower; bee; spider; pig; table; hamburger",
+        "readingTitle": "All About Me",
+        "filename": "2aOboRLz66GxYNKLbQ0eaoYAWVSnmXNnlylIPAem.webp",
+        "transcription": "Parent-supplied image dated 26/12/2026. Preserve the printed composite 'talk/eat' as one core target and intentional repeated boy/girl as lesson key targets."
+      }
+    },
+    {
+      "classId": "PK2_2606",
+      "displayClass": "PK2",
+      "printedClass": "RISE DBP_PK2_2606",
+      "topicId": "all-about-me",
+      "theme": "6 - All About Me",
+      "song": "Head Shoulders Knees and Toes",
+      "id": "pk2-2606-t6-l6",
+      "lessonNumber": 6,
+      "name": "PK2_6 - All About Me_6",
+      "date": "2026-12-27",
+      "title": "Exploration: Eyes, Nose, Mouth, Ears, Face, Hair, See, Talk/Eat, Smell, and Hear",
+      "core": [
+        "eyes",
+        "nose",
+        "mouth",
+        "ears",
+        "face",
+        "hair",
+        "see",
+        "talk-eat",
+        "smell",
+        "hear"
+      ],
+      "key": [
+        "photo",
+        "boy",
+        "girl",
+        "rabbit",
+        "cat",
+        "cow",
+        "dog",
+        "telephone",
+        "apple",
+        "dark",
+        "flower",
+        "bee",
+        "spider",
+        "pig",
+        "table",
+        "hamburger"
+      ],
+      "sourceQuestions": [
+        "What are these?",
+        "What's this?",
+        "Where is your face/nose/mouth/hair?",
+        "Where are your eyes/ears?",
+        "What can eyes/ears/nose/mouth do?"
+      ],
+      "sourceAnswers": [
+        "These are my ears/eyes.",
+        "This is my face/mouse/nose.",
+        "I have one/two...",
+        "Touch my...",
+        "My eyes can see.",
+        "My ears can hear.",
+        "My nose can smell.",
+        "My mouth can talk/eat."
+      ],
+      "reading": "All About Me: Review earlier sections of the story. Parent-led, unscored.",
+      "source": {
+        "printedTitle": "Exploration: Eyes, Nose, Mouth, Ears, Face, Hair, See, Talk/Eat, Smell, and Hear",
+        "printedClass": "RISE DBP_PK2_2606",
+        "printedCoreWords": "eyes; nose; mouth; ears; face; hair; see; talk/eat; smell; hear",
+        "printedKeyWords": "photo; boy; girl; rabbit; cat; cow; dog; telephone; apple; dark; boy; girl; flower; bee; spider; pig; table; hamburger",
+        "readingTitle": "All About Me",
+        "filename": "2aOboRLz66QxrtR0xMtMqlXdH0cjNyFPAeFD5rgu.webp",
+        "transcription": "Parent-supplied image dated 27/12/2026. Repeats boy and girl in source key columns; each is represented once as a target due to lesson target uniqueness. Source duplicate text preserved."
+      }
+    }
+  ]
+}
